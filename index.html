@@ -1,0 +1,3871 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="Iván Finanzas" />
+  <meta name="theme-color" content="#05070c" />
+  <title>Iván Finanzas</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj4KPGRlZnM+CjxsaW5lYXJHcmFkaWVudCBpZD0iZzEiIHgxPSIwJSIgeTE9IjAlIiB4Mj0iMTAwJSIgeTI9IjEwMCUiPgo8c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjZjBkNDg4Ii8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiNjZGExNDkiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiNhOTg0M2EiLz4KPC9saW5lYXJHcmFkaWVudD4KPGxpbmVhckdyYWRpZW50IGlkPSJnMiIgeDE9IjAlIiB5MT0iMCUiIHgyPSIxMDAlIiB5Mj0iMTAwJSI+CjxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiM3Njg2YWQiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiM0YTU2NzAiLz4KPC9saW5lYXJHcmFkaWVudD4KPC9kZWZzPgo8cmVjdCB3aWR0aD0iMTAwIiBoZWlnaHQ9IjEwMCIgcng9IjIyIiBmaWxsPSIjMGEwZDE2Ii8+CjxyZWN0IHg9IjMiIHk9IjMiIHdpZHRoPSI5NCIgaGVpZ2h0PSI5NCIgcng9IjE5IiBmaWxsPSJub25lIiBzdHJva2U9IiNjZGExNDkiIHN0cm9rZS1vcGFjaXR5PSIwLjM1IiBzdHJva2Utd2lkdGg9IjEuNSIvPgo8cG9seWdvbiBwb2ludHM9IjIyLDI2IDM1LDI2IDI5LDMzIDI0LDMzIiBmaWxsPSJ1cmwoI2cxKSIvPgo8cmVjdCB4PSIyNSIgeT0iMzMiIHdpZHRoPSI2LjUiIGhlaWdodD0iMzgiIHJ4PSIxLjUiIGZpbGw9InVybCgjZzEpIi8+CjxyZWN0IHg9IjQxIiB5PSIyNiIgd2lkdGg9IjciIGhlaWdodD0iNDUiIHJ4PSIxLjUiIGZpbGw9InVybCgjZzIpIi8+Cjxwb2x5Z29uIHBvaW50cz0iNDEsMjYgNzQsMjYgNjcsMzQgNDEsMzQiIGZpbGw9InVybCgjZzIpIi8+Cjxwb2x5Z29uIHBvaW50cz0iNDEsNDUgNjQsNDUgNTgsNTMgNDEsNTMiIGZpbGw9InVybCgjZzIpIi8+CjxyZWN0IHg9IjcwIiB5PSI1OSIgd2lkdGg9IjUuNSIgaGVpZ2h0PSIxMyIgcng9IjEuMiIgZmlsbD0idXJsKCNnMSkiLz4KPHJlY3QgeD0iNzciIHk9IjUxIiB3aWR0aD0iNS41IiBoZWlnaHQ9IjIxIiByeD0iMS4yIiBmaWxsPSJ1cmwoI2cxKSIvPgo8cmVjdCB4PSI4NCIgeT0iNDEiIHdpZHRoPSI1LjUiIGhlaWdodD0iMzEiIHJ4PSIxLjIiIGZpbGw9InVybCgjZzEpIi8+CjxwYXRoIGQ9Ik00MSw3OCBRNjQsODYgODgsNjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0idXJsKCNnMSkiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+Cjwvc3ZnPgo=" />
+  <link rel="apple-touch-icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj4KPGRlZnM+CjxsaW5lYXJHcmFkaWVudCBpZD0iZzEiIHgxPSIwJSIgeTE9IjAlIiB4Mj0iMTAwJSIgeTI9IjEwMCUiPgo8c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjZjBkNDg4Ii8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiNjZGExNDkiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiNhOTg0M2EiLz4KPC9saW5lYXJHcmFkaWVudD4KPGxpbmVhckdyYWRpZW50IGlkPSJnMiIgeDE9IjAlIiB5MT0iMCUiIHgyPSIxMDAlIiB5Mj0iMTAwJSI+CjxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiM3Njg2YWQiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiM0YTU2NzAiLz4KPC9saW5lYXJHcmFkaWVudD4KPC9kZWZzPgo8cmVjdCB3aWR0aD0iMTAwIiBoZWlnaHQ9IjEwMCIgcng9IjIyIiBmaWxsPSIjMGEwZDE2Ii8+CjxyZWN0IHg9IjMiIHk9IjMiIHdpZHRoPSI5NCIgaGVpZ2h0PSI5NCIgcng9IjE5IiBmaWxsPSJub25lIiBzdHJva2U9IiNjZGExNDkiIHN0cm9rZS1vcGFjaXR5PSIwLjM1IiBzdHJva2Utd2lkdGg9IjEuNSIvPgo8cG9seWdvbiBwb2ludHM9IjIyLDI2IDM1LDI2IDI5LDMzIDI0LDMzIiBmaWxsPSJ1cmwoI2cxKSIvPgo8cmVjdCB4PSIyNSIgeT0iMzMiIHdpZHRoPSI2LjUiIGhlaWdodD0iMzgiIHJ4PSIxLjUiIGZpbGw9InVybCgjZzEpIi8+CjxyZWN0IHg9IjQxIiB5PSIyNiIgd2lkdGg9IjciIGhlaWdodD0iNDUiIHJ4PSIxLjUiIGZpbGw9InVybCgjZzIpIi8+Cjxwb2x5Z29uIHBvaW50cz0iNDEsMjYgNzQsMjYgNjcsMzQgNDEsMzQiIGZpbGw9InVybCgjZzIpIi8+Cjxwb2x5Z29uIHBvaW50cz0iNDEsNDUgNjQsNDUgNTgsNTMgNDEsNTMiIGZpbGw9InVybCgjZzIpIi8+CjxyZWN0IHg9IjcwIiB5PSI1OSIgd2lkdGg9IjUuNSIgaGVpZ2h0PSIxMyIgcng9IjEuMiIgZmlsbD0idXJsKCNnMSkiLz4KPHJlY3QgeD0iNzciIHk9IjUxIiB3aWR0aD0iNS41IiBoZWlnaHQ9IjIxIiByeD0iMS4yIiBmaWxsPSJ1cmwoI2cxKSIvPgo8cmVjdCB4PSI4NCIgeT0iNDEiIHdpZHRoPSI1LjUiIGhlaWdodD0iMzEiIHJ4PSIxLjIiIGZpbGw9InVybCgjZzEpIi8+CjxwYXRoIGQ9Ik00MSw3OCBRNjQsODYgODgsNjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0idXJsKCNnMSkiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+Cjwvc3ZnPgo=" />
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;0,9..40,800;1,9..40,400&family=DM+Mono:wght@400;500&display=swap');
+
+    /* ─── Variables · Identidad Iván Finanzas (negro / azul oscuro / dorado) ─── */
+    :root {
+      --bg:         #05070c;
+      --surface:    #0a0d16;
+      --card:       #10131e;
+      --card-alt:   #161a28;
+      --border:     rgba(205,161,73,0.08);
+      --border-md:  rgba(205,161,73,0.16);
+      --text:       #e4e7ef;
+      --text-dim:   #9aa1b5;
+      --muted:      #565d72;
+      --accent:     #cda149;
+      --accent-dim: #a9843a;
+      --accent-bg:  rgba(205,161,73,0.09);
+      --warn:       #d99a4e;
+      --warn-bg:    rgba(217,154,78,0.09);
+      --danger:     #cc5f56;
+      --danger-bg:  rgba(204,95,86,0.09);
+      --success:    #cda149;
+      --salary:     #5f6d92;
+      --salary-bg:  rgba(95,109,146,0.12);
+      --gold:       #e8c468;
+      --gold-bg:    rgba(232,196,104,0.09);
+      --radius:     18px;
+      --radius-sm:  12px;
+      --radius-xs:  8px;
+      --shadow:     0 8px 32px rgba(0,0,0,0.55);
+      --shadow-sm:  0 2px 12px rgba(0,0,0,0.35);
+      --font:       'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      --mono:       'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      --transition: 0.22s cubic-bezier(.4,0,.2,1);
+    }
+    [data-theme="light"] {
+      --bg:         #f4f2ec;
+      --surface:    #ece8de;
+      --card:       #ffffff;
+      --card-alt:   #faf8f2;
+      --border:     rgba(20,24,38,0.07);
+      --border-md:  rgba(20,24,38,0.12);
+      --text:       #171a24;
+      --text-dim:   #4a4f63;
+      --muted:      #8a8d9e;
+      --accent-bg:  rgba(180,138,58,0.12);
+      --warn-bg:    rgba(217,154,78,0.12);
+      --danger-bg:  rgba(204,95,86,0.12);
+      --salary-bg:  rgba(95,109,146,0.14);
+      --gold-bg:    rgba(232,196,104,0.14);
+      --shadow:     0 8px 32px rgba(20,16,4,0.10);
+      --shadow-sm:  0 2px 12px rgba(20,16,4,0.06);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: var(--font);
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100dvh;
+      overscroll-behavior: none;
+      -webkit-font-smoothing: antialiased;
+    }
+    button { font-family: var(--font); cursor: pointer; border: none; outline: none; }
+    input, select, textarea { font-family: var(--font); outline: none; }
+
+    ::-webkit-scrollbar { width: 3px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: var(--border-md); border-radius: 4px; }
+
+    /* ─── Layout ─── */
+    .app { max-width: 480px; margin: 0 auto; padding: 0 0 100px; }
+
+    /* ─── Header ─── */
+    .header {
+      position: sticky; top: 42px; z-index: 50;
+      background: var(--bg);
+      padding: 20px 20px 12px;
+    }
+    .header-top {
+      display: flex; justify-content: space-between; align-items: center;
+    }
+    .greeting { font-size: 22px; font-weight: 800; letter-spacing: -0.5px; }
+    .greeting span { color: var(--accent); }
+    .header-actions { display: flex; gap: 8px; }
+    .icon-btn {
+      width: 38px; height: 38px; border-radius: 50%;
+      background: var(--card); border: 1px solid var(--border);
+      display: flex; align-items: center; justify-content: center;
+      color: var(--muted); font-size: 16px;
+      transition: all var(--transition);
+    }
+    .icon-btn:hover, .icon-btn:active { background: var(--card-alt); color: var(--text); }
+
+    /* ─── Ciclo Financiero Banner ─── */
+    .ciclo-banner {
+      margin: 0 20px 14px;
+      background: var(--card);
+      border: 1px solid var(--border-md);
+      border-radius: var(--radius);
+      padding: 14px 16px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      box-shadow: var(--shadow-sm);
+      position: relative;
+      overflow: hidden;
+    }
+    .ciclo-banner::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 2px;
+      background: linear-gradient(90deg, var(--accent), var(--salary));
+    }
+    .ciclo-info-main {
+      grid-column: 1 / -1;
+      display: flex; align-items: center; justify-content: space-between;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 2px;
+    }
+    .ciclo-title {
+      font-size: 10px; font-weight: 700;
+      letter-spacing: 1px; text-transform: uppercase;
+      color: var(--accent); display: flex; align-items: center; gap: 5px;
+    }
+    .ciclo-range { font-size: 12px; font-weight: 600; color: var(--text-dim); font-family: var(--mono); }
+    .ciclo-stat { display: flex; flex-direction: column; gap: 2px; }
+    .ciclo-stat-label { font-size: 10px; color: var(--muted); font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px; }
+    .ciclo-stat-value { font-size: 14px; font-weight: 700; color: var(--text); display: flex; align-items: center; gap: 4px; }
+    .ciclo-stat-value.accent { color: var(--accent); }
+    .ciclo-stat-value.salary { color: var(--salary); }
+    .ciclo-stat-value.warn   { color: var(--warn); }
+    .pulse-dot {
+      width: 6px; height: 6px; border-radius: 50%;
+      background: var(--accent); animation: pulseDot 2s infinite;
+    }
+    @keyframes pulseDot {
+      0%,100% { opacity:1; transform:scale(1); }
+      50%      { opacity:0.4; transform:scale(0.7); }
+    }
+
+    /* ─── Tarjetas de resumen ─── */
+    .summary-grid {
+      padding: 0 20px 14px;
+      display: grid; grid-template-columns: 1fr 1fr; gap: 10px;
+    }
+    .summary-card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 16px;
+      box-shadow: var(--shadow-sm);
+      transition: transform var(--transition);
+    }
+    .summary-card:active { transform: scale(0.98); }
+    .summary-card.main {
+      grid-column: 1 / -1;
+      background: linear-gradient(135deg, #0c1018 0%, #10141f 45%, #1c1710 100%);
+      border-color: rgba(205,161,73,0.22);
+      position: relative; overflow: hidden;
+    }
+    .summary-card.main::after {
+      content: '◈';
+      position: absolute; right: 16px; bottom: 8px;
+      font-size: 56px; color: rgba(232,196,104,0.08); line-height: 1;
+    }
+    .card-label {
+      font-size: 10px; font-weight: 700;
+      letter-spacing: 1px; text-transform: uppercase;
+      color: var(--muted); margin-bottom: 6px;
+    }
+    .summary-card.main .card-label { color: rgba(255,255,255,0.5); }
+    .card-value {
+      font-size: 26px; font-weight: 800;
+      letter-spacing: -1px; color: var(--text); line-height: 1;
+      font-family: var(--mono);
+    }
+    .summary-card.main .card-value { color: #fff; font-size: 30px; }
+    .card-sub { font-size: 11px; color: var(--muted); margin-top: 4px; }
+    .summary-card.main .card-sub { color: rgba(255,255,255,0.5); }
+    .card-edit-btn {
+      background: rgba(255,255,255,0.12);
+      border: 1px solid rgba(255,255,255,0.12);
+      color: rgba(255,255,255,0.8);
+      font-size: 11px; padding: 5px 12px;
+      border-radius: 20px; margin-top: 12px;
+      font-weight: 600; transition: background var(--transition);
+    }
+    .card-edit-btn:hover { background: rgba(255,255,255,0.2); }
+
+    /* ─── Barra de progreso ─── */
+    .progress-wrap { padding: 0 20px 14px; }
+    .progress-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+    .progress-label { font-size: 12px; color: var(--text-dim); font-weight: 500; }
+    .progress-pct { font-size: 13px; font-weight: 800; color: var(--text); font-family: var(--mono); }
+    .progress-bar-bg { height: 6px; background: var(--card); border-radius: 6px; overflow: hidden; }
+    .progress-bar-fill { height: 100%; border-radius: 6px; transition: width 0.6s cubic-bezier(.4,0,.2,1), background 0.3s; }
+
+    /* ─── Insights ─── */
+    .insights {
+      padding: 0 20px 14px;
+      display: grid; grid-template-columns: 1fr 1fr; gap: 8px;
+    }
+    .insight-chip {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: var(--radius-sm); padding: 11px 13px; font-size: 11px;
+    }
+    .insight-chip .label { color: var(--muted); margin-bottom: 3px; font-size: 10px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px; }
+    .insight-chip .value { font-weight: 700; font-size: 13px; color: var(--text); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+    /* ─── Sección ─── */
+    .section { padding: 0 20px 14px; }
+    .section-title {
+      font-size: 10px; font-weight: 700;
+      letter-spacing: 1px; text-transform: uppercase;
+      color: var(--muted); margin-bottom: 12px;
+    }
+
+    /* ─── Formulario ─── */
+    .form-card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 18px;
+      box-shadow: var(--shadow-sm);
+    }
+    .form-row { margin-bottom: 10px; }
+    .form-row:last-child { margin-bottom: 0; }
+    .form-label {
+      font-size: 10px; font-weight: 700; color: var(--muted);
+      letter-spacing: 0.8px; text-transform: uppercase;
+      margin-bottom: 6px; display: block;
+    }
+    .form-input {
+      width: 100%; background: var(--bg);
+      border: 1.5px solid var(--border-md);
+      border-radius: var(--radius-sm); padding: 13px 15px;
+      color: var(--text); font-size: 15px; font-weight: 500;
+      transition: border-color var(--transition), box-shadow var(--transition);
+      -webkit-appearance: none;
+    }
+    .form-input:focus { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(61,217,179,0.12); }
+    .form-input::placeholder { color: var(--muted); }
+    select.form-input { cursor: pointer; }
+    .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .amount-wrap { position: relative; }
+    .amount-prefix {
+      position: absolute; left: 13px; top: 50%;
+      transform: translateY(-50%);
+      font-size: 15px; font-weight: 700; color: var(--accent);
+      font-family: var(--mono);
+    }
+    .amount-wrap .form-input { padding-left: 26px; font-family: var(--mono); }
+    .btn-primary {
+      width: 100%; background: var(--accent); color: #0a1a16;
+      font-size: 15px; font-weight: 800;
+      padding: 15px; border-radius: var(--radius-sm);
+      border: none; transition: all var(--transition);
+      letter-spacing: 0.2px; margin-top: 4px;
+    }
+    .btn-primary:active { transform: scale(0.98); background: var(--accent-dim); }
+    .btn-primary:hover { background: var(--accent-dim); color: #fff; }
+
+    /* ─── Lista de gastos ─── */
+    .gastos-lista { display: flex; flex-direction: column; gap: 7px; }
+    .gasto-item {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 13px 15px;
+      display: flex; align-items: center; gap: 12px;
+      box-shadow: var(--shadow-sm);
+      transition: all var(--transition);
+      animation: slideIn 0.25s cubic-bezier(.4,0,.2,1);
+      cursor: pointer;
+    }
+    .gasto-item:hover { border-color: rgba(61,217,179,0.3); transform: translateX(2px); }
+    @keyframes slideIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    .cat-icon {
+      width: 40px; height: 40px; border-radius: 12px;
+      background: var(--card-alt);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 18px; flex-shrink: 0;
+    }
+    .gasto-info { flex: 1; min-width: 0; }
+    .gasto-cat { font-size: 13px; font-weight: 700; color: var(--text); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .gasto-nota { font-size: 11px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; margin-top: 1px; }
+    .gasto-right { text-align: right; flex-shrink: 0; }
+    .gasto-amount { font-size: 14px; font-weight: 800; color: var(--warn); letter-spacing: -0.3px; font-family: var(--mono); }
+    .gasto-fecha { font-size: 10px; color: var(--muted); margin-top: 1px; }
+
+    .empty-state { text-align: center; padding: 36px 20px; color: var(--muted); }
+    .empty-state .icon { font-size: 36px; margin-bottom: 10px; }
+    .empty-state p { font-size: 13px; line-height: 1.6; }
+
+    /* ─── Modal ─── */
+    .modal-overlay {
+      position: fixed; inset: 0; z-index: 100;
+      background: rgba(0,0,0,0.7); backdrop-filter: blur(6px);
+      display: flex; align-items: flex-end; justify-content: center;
+      padding: 20px; opacity: 0; pointer-events: none;
+      transition: opacity var(--transition);
+    }
+    .modal-overlay.open { opacity: 1; pointer-events: all; }
+    .modal {
+      background: var(--surface); border: 1px solid var(--border-md);
+      border-radius: var(--radius) var(--radius) var(--radius-sm) var(--radius-sm);
+      padding: 24px; width: 100%; max-width: 440px;
+      transform: translateY(20px); transition: transform var(--transition);
+      max-height: 90dvh; overflow-y: auto;
+    }
+    .modal-overlay.open .modal { transform: translateY(0); }
+    .modal-header {
+      display: flex; justify-content: space-between; align-items: center;
+      margin-bottom: 20px;
+    }
+    .modal-title { font-size: 17px; font-weight: 800; letter-spacing: -0.3px; }
+    .modal-close {
+      width: 32px; height: 32px; border-radius: 50%;
+      background: var(--card); color: var(--muted);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 15px; transition: all var(--transition);
+    }
+    .modal-close:hover { background: var(--card-alt); color: var(--text); }
+    .modal-actions { display: flex; gap: 10px; margin-top: 16px; }
+    .btn-danger {
+      background: var(--danger-bg); color: var(--danger);
+      border: 1px solid rgba(240,96,96,0.2);
+      padding: 13px 18px; border-radius: var(--radius-sm);
+      font-size: 13px; font-weight: 700;
+      transition: all var(--transition); flex: 0; white-space: nowrap;
+    }
+    .btn-danger:hover { background: rgba(240,96,96,0.18); }
+    .btn-save {
+      background: var(--accent); color: #0a1a16;
+      padding: 13px 20px; border-radius: var(--radius-sm);
+      font-size: 13px; font-weight: 800; flex: 1;
+      transition: all var(--transition);
+    }
+    .btn-save:hover { background: var(--accent-dim); color: #fff; }
+
+    /* ─── Historial ─── */
+    .historial-list { display: flex; flex-direction: column; gap: 8px; }
+    .historial-item {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: var(--radius); overflow: hidden;
+    }
+    .historial-header {
+      padding: 13px 15px;
+      display: flex; justify-content: space-between; align-items: center;
+      cursor: pointer; user-select: none;
+      transition: background var(--transition);
+    }
+    .historial-header:hover { background: var(--card-alt); }
+    .hist-semana { font-size: 12px; font-weight: 700; color: var(--text); font-family: var(--mono); }
+    .hist-meta { font-size: 11px; color: var(--muted); margin-top: 2px; }
+    .hist-badge {
+      display: inline-block; font-size: 9px; font-weight: 700;
+      padding: 2px 6px; border-radius: 4px;
+      text-transform: uppercase; letter-spacing: 0.5px; margin-left: 6px;
+    }
+    .hist-badge.ciclo { background: var(--salary-bg); color: var(--salary); }
+    .hist-total { font-size: 13px; font-weight: 800; color: var(--warn); font-family: var(--mono); }
+    .hist-chevron { color: var(--muted); transition: transform var(--transition); font-size: 11px; }
+    .historial-item.open .hist-chevron { transform: rotate(180deg); }
+    .historial-body {
+      border-top: 1px solid var(--border); max-height: 0;
+      overflow: hidden; transition: max-height 0.35s cubic-bezier(.4,0,.2,1);
+    }
+    .historial-item.open .historial-body { max-height: 700px; }
+    .hist-gastos { padding: 10px 15px; display: flex; flex-direction: column; gap: 4px; }
+    .hist-gasto-row {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 7px 0; border-bottom: 1px solid var(--border); font-size: 12px;
+    }
+    .hist-gasto-row:last-child { border-bottom: none; }
+    .hist-gasto-cat { font-weight: 600; }
+    .hist-gasto-amount { color: var(--warn); font-weight: 700; font-family: var(--mono); }
+
+    /* ─── Ciclo divider en historial ─── */
+    .hist-ciclo-divider {
+      padding: 6px 15px; font-size: 10px;
+      font-weight: 700; color: var(--salary);
+      text-transform: uppercase; letter-spacing: 1px;
+      background: var(--salary-bg);
+      border-bottom: 1px solid var(--border);
+      display: flex; align-items: center; gap: 6px;
+    }
+
+    /* ─── Tabs ─── */
+    .nav-tabs {
+      position: fixed; bottom: 0; left: 0; right: 0; z-index: 60;
+      background: var(--surface); border-top: 1px solid var(--border);
+      display: flex; padding: 0 4px;
+      padding-bottom: env(safe-area-inset-bottom);
+    }
+    .nav-tab {
+      flex: 1; display: flex; flex-direction: column;
+      align-items: center; justify-content: center;
+      padding: 8px 0; gap: 3px;
+      color: var(--muted); font-size: 8px; font-weight: 700;
+      letter-spacing: 0.4px; transition: color var(--transition);
+      background: none; text-transform: uppercase;
+    }
+    .nav-tab .tab-icon { font-size: 18px; transition: transform var(--transition); }
+    .nav-tab.active { color: var(--accent); }
+    .nav-tab.active .tab-icon { transform: translateY(-2px); }
+
+    /* ─── Páginas ─── */
+    .page { display: none; }
+    .page.active { display: block; }
+
+    /* ─── Toast ─── */
+    .toast {
+      position: fixed; top: 20px; left: 50%;
+      transform: translateX(-50%) translateY(-80px);
+      background: var(--card); border: 1px solid var(--border-md);
+      border-radius: var(--radius-sm); padding: 11px 20px;
+      font-size: 13px; font-weight: 600; color: var(--text);
+      z-index: 200; transition: transform 0.3s cubic-bezier(.4,0,.2,1);
+      box-shadow: var(--shadow); white-space: nowrap;
+    }
+    .toast.show { transform: translateX(-50%) translateY(0); }
+    .toast.success { border-color: rgba(61,217,179,0.3); color: var(--accent); }
+    .toast.warn { border-color: rgba(245,166,35,0.3); color: var(--warn); }
+    .toast.danger { border-color: rgba(240,96,96,0.3); color: var(--danger); }
+
+    /* ─── Configuración ─── */
+    .config-card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: var(--radius); overflow: hidden; margin-bottom: 12px;
+    }
+    .config-row {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 15px 16px; border-bottom: 1px solid var(--border);
+      transition: background var(--transition);
+    }
+    .config-row:last-child { border-bottom: none; }
+    .config-row:hover { background: var(--card-alt); }
+    .config-label { font-size: 14px; font-weight: 600; }
+    .config-sublabel { font-size: 11px; color: var(--muted); margin-top: 2px; }
+    .toggle { position: relative; width: 46px; height: 26px; }
+    .toggle input { opacity: 0; width: 0; height: 0; }
+    .slider {
+      position: absolute; inset: 0; background: var(--card-alt);
+      border-radius: 26px; cursor: pointer; transition: background 0.3s;
+    }
+    .slider::before {
+      content: ''; position: absolute;
+      width: 20px; height: 20px; left: 3px; top: 3px;
+      background: #fff; border-radius: 50%;
+      transition: transform 0.3s cubic-bezier(.4,0,.2,1);
+    }
+    input:checked + .slider { background: var(--accent); }
+    input:checked + .slider::before { transform: translateX(20px); }
+
+    .btn-reset {
+      width: 100%; background: var(--danger-bg); color: var(--danger);
+      border: 1px solid rgba(240,96,96,0.2);
+      padding: 13px; border-radius: var(--radius-sm);
+      font-size: 13px; font-weight: 700; transition: all var(--transition);
+    }
+    .btn-reset:hover { background: rgba(240,96,96,0.18); }
+    .btn-export {
+      width: 100%; background: var(--card); color: var(--text);
+      border: 1px solid var(--border); padding: 13px;
+      border-radius: var(--radius-sm); font-size: 13px;
+      font-weight: 700; transition: all var(--transition); margin-bottom: 8px;
+    }
+    .btn-export:hover { background: var(--card-alt); }
+
+    /* ─── Week-label en header ─── */
+    .week-label { font-size: 11px; color: var(--muted); letter-spacing: 0.3px; margin-top: 2px; font-weight: 500; }
+
+    /* ════════════════════════════════════════════
+       NUEVO: DASHBOARD PATRIMONIO (mini cards)
+    ════════════════════════════════════════════ */
+    .patrimonio-grid {
+      padding: 0 20px 14px;
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px;
+    }
+    .pat-card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: var(--radius-sm); padding: 12px 10px;
+      text-align: center;
+    }
+    .pat-card-icon { font-size: 20px; margin-bottom: 4px; }
+    .pat-card-label { font-size: 9px; color: var(--muted); font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 3px; }
+    .pat-card-value { font-size: 13px; font-weight: 800; color: var(--text); font-family: var(--mono); }
+    .pat-card-value.accent { color: var(--accent); }
+    .pat-card-value.salary { color: var(--salary); }
+    .pat-card-value.gold { color: var(--gold); }
+    .pat-card-value.warn { color: var(--warn); }
+    .pat-card-value.danger { color: var(--danger); }
+
+    /* Canvas mini chart */
+    .mini-chart-wrap {
+      padding: 0 20px 14px;
+    }
+    .mini-chart-card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 16px;
+      box-shadow: var(--shadow-sm);
+    }
+    .mini-chart-title {
+      font-size: 10px; font-weight: 700; color: var(--muted);
+      text-transform: uppercase; letter-spacing: 1px; margin-bottom: 12px;
+    }
+
+    /* ════════════════════════════════════════════
+       NUEVO: AHORRO E INVERSIÓN
+    ════════════════════════════════════════════ */
+    .ahorro-hero {
+      margin: 0 20px 18px;
+      background: linear-gradient(135deg, #0c1018 0%, #10141f 45%, #1c1710 100%);
+      border: 1px solid rgba(205,161,73,0.22);
+      border-radius: var(--radius); padding: 20px;
+      box-shadow: var(--shadow-sm);
+      position: relative; overflow: hidden;
+    }
+    .ahorro-hero::after {
+      content: '🐷'; position: absolute; right: 14px; bottom: -6px;
+      font-size: 64px; opacity: 0.06; line-height: 1;
+    }
+    .ahorro-hero-label { font-size: 10px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: rgba(255,255,255,0.5); margin-bottom: 6px; }
+    .ahorro-hero-value { font-size: 30px; font-weight: 800; letter-spacing: -1px; color: #fff; font-family: var(--mono); }
+    .ahorro-hero-sub { font-size: 12px; margin-top: 8px; color: rgba(255,255,255,0.55); font-weight: 600; position: relative; z-index: 1; }
+    .ahorro-hero-sub b { color: var(--gold); font-weight: 800; }
+
+    .ahorro-list { display: flex; flex-direction: column; gap: 12px; }
+    .ahorro-card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 17px 18px;
+      box-shadow: var(--shadow-sm);
+      animation: slideIn 0.25s cubic-bezier(.4,0,.2,1);
+      position: relative; overflow: hidden;
+      transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
+    }
+    .ahorro-card:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(0,0,0,0.35); }
+    .ahorro-card::before {
+      content: ''; position: absolute;
+      top: 0; left: 0; bottom: 0; width: 3px;
+    }
+    .ahorro-card-header { display: flex; align-items: flex-start; justify-content: space-between; margin-bottom: 12px; }
+    .ahorro-card-left { display: flex; align-items: center; gap: 12px; }
+    .ahorro-icon {
+      width: 44px; height: 44px; border-radius: 14px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 21px; flex-shrink: 0;
+      box-shadow: inset 0 0 0 1px rgba(255,255,255,0.04);
+    }
+    .ahorro-name { font-size: 15px; font-weight: 800; letter-spacing: -0.2px; }
+    .ahorro-type { font-size: 9.5px; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: 0.6px; margin-top: 2px; }
+    .ahorro-menu-btn {
+      background: none; color: var(--muted);
+      font-size: 18px; padding: 4px; border-radius: 8px;
+      transition: color var(--transition);
+    }
+    .ahorro-menu-btn:hover { color: var(--text); }
+    .ahorro-amounts { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 12px; }
+    .ahorro-stat { }
+    .ahorro-stat-label { font-size: 10px; color: var(--muted); font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px; }
+    .ahorro-stat-value { font-size: 18px; font-weight: 800; letter-spacing: -0.5px; font-family: var(--mono); }
+    .ahorro-stat-value.positive { color: var(--accent); }
+    .ahorro-stat-value.neutral { color: var(--text); }
+    .ahorro-stat-value.muted-val { color: var(--text-dim); font-size: 14px; }
+    .ahorro-progress-wrap { margin-bottom: 10px; }
+    .ahorro-progress-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 5px; }
+    .ahorro-progress-pct { font-size: 12px; font-weight: 800; font-family: var(--mono); }
+    .ahorro-progress-meta { font-size: 10px; color: var(--muted); }
+    .ahorro-bar-bg { height: 7px; background: var(--bg); border-radius: 10px; overflow: hidden; }
+    .ahorro-bar-fill { height: 100%; border-radius: 10px; transition: width 0.6s cubic-bezier(.4,0,.2,1); }
+    .ahorro-footer { display: flex; gap: 6px; }
+    .ahorro-action-btn {
+      flex: 1; padding: 9px; border-radius: var(--radius-xs);
+      font-size: 11px; font-weight: 700;
+      transition: all var(--transition);
+    }
+    .ahorro-action-btn.add {
+      background: var(--accent-bg); color: var(--accent);
+      border: 1px solid rgba(61,217,179,0.2);
+    }
+    .ahorro-action-btn.add:hover { background: rgba(61,217,179,0.15); }
+    .ahorro-action-btn.withdraw {
+      background: var(--warn-bg); color: var(--warn);
+      border: 1px solid rgba(245,166,35,0.2);
+    }
+    .ahorro-action-btn.withdraw:hover { background: rgba(245,166,35,0.15); }
+    .ahorro-action-btn.edit-btn {
+      background: var(--card-alt); color: var(--text-dim);
+      border: 1px solid var(--border);
+    }
+    .ahorro-action-btn.edit-btn:hover { background: var(--bg); }
+
+    /* Simulador */
+    .simulador-card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 18px;
+      box-shadow: var(--shadow-sm);
+    }
+    .sim-resultado {
+      margin-top: 14px; padding-top: 14px;
+      border-top: 1px solid var(--border);
+    }
+    .sim-result-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 8px; margin-bottom: 12px; }
+    .sim-result-item { text-align: center; }
+    .sim-result-label { font-size: 9px; color: var(--muted); font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 3px; }
+    .sim-result-val { font-size: 13px; font-weight: 800; font-family: var(--mono); }
+    .sim-result-val.accent { color: var(--accent); }
+    .sim-result-val.salary { color: var(--salary); }
+    .sim-result-val.gold { color: var(--gold); }
+    .sim-canvas-wrap { border-radius: var(--radius-xs); overflow: hidden; }
+    canvas { display: block; width: 100%; }
+
+    /* Botón añadir */
+    .btn-add-new {
+      width: 100%; background: var(--card-alt); color: var(--text-dim);
+      border: 1.5px dashed var(--border-md);
+      padding: 14px; border-radius: var(--radius);
+      font-size: 13px; font-weight: 700;
+      transition: all var(--transition); margin-bottom: 10px;
+    }
+    .btn-add-new:hover { background: var(--card); color: var(--text); border-color: var(--accent); }
+
+    /* ════════════════════════════════════════════
+       NUEVO: GASTOS FIJOS
+    ════════════════════════════════════════════ */
+    .gf-resumen {
+      margin: 0 20px 14px;
+      background: var(--card); border: 1px solid var(--border-md);
+      border-radius: var(--radius); padding: 16px;
+      box-shadow: var(--shadow-sm); position: relative; overflow: hidden;
+    }
+    .gf-resumen::before {
+      content: ''; position: absolute;
+      top: 0; left: 0; right: 0; height: 2px;
+      background: linear-gradient(90deg, var(--salary), var(--gold));
+    }
+    .gf-resumen-grid { display: grid; grid-template-columns: repeat(2,1fr); gap: 10px; }
+    .gf-stat { }
+    .gf-stat-label { font-size: 10px; color: var(--muted); font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 3px; }
+    .gf-stat-value { font-size: 18px; font-weight: 800; font-family: var(--mono); }
+    .gf-stat-value.accent { color: var(--accent); }
+    .gf-stat-value.warn { color: var(--warn); }
+    .gf-stat-value.danger { color: var(--danger); }
+    .gf-stat-value.salary { color: var(--salary); }
+    .gf-progress-wrap { margin-top: 12px; }
+    .gf-progress-label { font-size: 11px; color: var(--text-dim); margin-bottom: 6px; display: flex; justify-content: space-between; }
+
+    .gf-lista { display: flex; flex-direction: column; gap: 8px; }
+    .gf-item {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 14px 15px;
+      display: flex; align-items: center; gap: 12px;
+      box-shadow: var(--shadow-sm);
+      transition: all var(--transition);
+      animation: slideIn 0.25s ease;
+    }
+    .gf-item.pagado {
+      opacity: 0.6;
+      border-color: rgba(61,217,179,0.15);
+    }
+    .gf-item.vencido { border-color: rgba(240,96,96,0.3); }
+    .gf-item.proximo { border-color: rgba(245,166,35,0.3); }
+    .gf-check-wrap { flex-shrink: 0; }
+    .gf-checkbox {
+      width: 26px; height: 26px; border-radius: 8px;
+      border: 2px solid var(--border-md); background: var(--bg);
+      display: flex; align-items: center; justify-content: center;
+      cursor: pointer; transition: all var(--transition); font-size: 14px;
+    }
+    .gf-checkbox.checked {
+      background: var(--accent); border-color: var(--accent); color: #0a1a16;
+    }
+    .gf-info { flex: 1; min-width: 0; }
+    .gf-name { font-size: 14px; font-weight: 700; color: var(--text); }
+    .gf-item.pagado .gf-name { text-decoration: line-through; color: var(--muted); }
+    .gf-meta { font-size: 11px; color: var(--muted); margin-top: 2px; display: flex; align-items: center; gap: 6px; }
+    .gf-badge {
+      font-size: 9px; font-weight: 700; padding: 2px 6px;
+      border-radius: 4px; text-transform: uppercase; letter-spacing: 0.5px;
+    }
+    .gf-badge.vencido { background: var(--danger-bg); color: var(--danger); }
+    .gf-badge.proximo { background: var(--warn-bg); color: var(--warn); }
+    .gf-badge.ok { background: var(--accent-bg); color: var(--accent); }
+    .gf-right { text-align: right; flex-shrink: 0; }
+    .gf-valor { font-size: 14px; font-weight: 800; color: var(--salary); font-family: var(--mono); }
+    .gf-fecha { font-size: 10px; color: var(--muted); margin-top: 2px; }
+    .gf-edit-btn {
+      background: none; color: var(--muted); font-size: 14px;
+      padding: 4px; border-radius: 6px; transition: color var(--transition);
+    }
+    .gf-edit-btn:hover { color: var(--text); }
+
+    /* ─── Alerta resumen GF ─── */
+    .gf-alert {
+      margin: 0 20px 10px;
+      background: var(--warn-bg); border: 1px solid rgba(245,166,35,0.25);
+      border-radius: var(--radius-sm); padding: 10px 13px;
+      font-size: 12px; font-weight: 600; color: var(--warn);
+      display: flex; align-items: center; gap: 8px;
+    }
+    .gf-alert.danger { background: var(--danger-bg); border-color: rgba(240,96,96,0.25); color: var(--danger); }
+
+    /* ════════════════════════════════════════════
+       IDENTIDAD · Iván Finanzas — logo, barra superior, splash
+    ════════════════════════════════════════════ */
+    .logo-mark { display: block; }
+    .logo-tile {
+      display: inline-flex; align-items: center; justify-content: center;
+      flex-shrink: 0;
+      background: linear-gradient(135deg, #0d1220, #171308);
+      border: 1px solid rgba(205,161,73,0.28);
+      border-radius: 8px;
+    }
+
+    .brand-bar {
+      position: sticky; top: 0; z-index: 60;
+      display: flex; align-items: center; gap: 9px;
+      padding: 10px 20px 8px;
+      max-width: 480px; margin: 0 auto;
+      background: var(--bg);
+    }
+    .brand-bar .logo-tile { width: 26px; height: 26px; }
+    .brand-bar .logo-mark { width: 17px; height: 17px; }
+    .brand-word {
+      display: flex; align-items: baseline; gap: 5px;
+      font-size: 12px; font-weight: 700;
+      letter-spacing: 2px; text-transform: uppercase;
+    }
+    .brand-word b { color: var(--text); font-weight: 800; }
+    .brand-word span { color: var(--accent); font-weight: 700; }
+    .brand-bar-tagline {
+      margin-left: auto; font-size: 9px; color: var(--muted);
+      letter-spacing: 0.5px; font-weight: 600;
+      display: none;
+    }
+    @media (min-width: 380px) {
+      .brand-bar-tagline { display: block; }
+    }
+
+    #splashScreen {
+      position: fixed; inset: 0; z-index: 9999;
+      background: var(--bg);
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      gap: 18px;
+      transition: opacity 0.5s ease, visibility 0.5s ease;
+    }
+    #splashScreen.hidden { opacity: 0; visibility: hidden; pointer-events: none; }
+    #splashScreen .logo-tile { width: 108px; height: 108px; border-radius: 26px; animation: splashFloat 2.6s ease-in-out infinite; }
+    #splashScreen .logo-mark { width: 66px; height: 66px; }
+    .splash-word {
+      text-align: center;
+    }
+    .splash-word .name {
+      font-size: 21px; font-weight: 800; letter-spacing: 4px;
+      color: var(--text);
+    }
+    .splash-word .name span { color: var(--accent); }
+    .splash-word .tagline {
+      margin-top: 8px; font-size: 10px; font-weight: 600;
+      letter-spacing: 1.5px; color: var(--muted); text-transform: uppercase;
+    }
+    @keyframes splashFloat {
+      0%,100% { transform: translateY(0); }
+      50%     { transform: translateY(-5px); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      #splashScreen .logo-tile { animation: none; }
+    }
+
+    /* ════════════════════════════════════════════
+       NUEVO: SUBTABS (Ahorro / Inversiones / Portafolio)
+    ════════════════════════════════════════════ */
+    .subtabs {
+      margin: 0 20px 16px;
+      display: grid; grid-template-columns: repeat(3,1fr);
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: var(--radius-sm); padding: 4px; gap: 2px;
+    }
+    .subtab {
+      background: none; color: var(--muted);
+      font-size: 11.5px; font-weight: 700; letter-spacing: 0.2px;
+      padding: 9px 4px; border-radius: 9px;
+      transition: all var(--transition);
+    }
+    .subtab.active { background: var(--card-alt); color: var(--accent); }
+    .subpage { display: none; }
+    .subpage.active { display: block; }
+
+    /* ─── Lista de inversiones ─── */
+    .inv-lista { display: flex; flex-direction: column; gap: 10px; }
+    .inv-item {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 15px 16px;
+      box-shadow: var(--shadow-sm);
+      animation: slideIn 0.25s cubic-bezier(.4,0,.2,1);
+      cursor: pointer;
+    }
+    .inv-item-top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px; }
+    .inv-item-left { display: flex; align-items: center; gap: 10px; }
+    .inv-cat-icon {
+      width: 38px; height: 38px; border-radius: 11px;
+      background: var(--card-alt);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 17px; flex-shrink: 0;
+    }
+    .inv-nombre { font-size: 14px; font-weight: 800; letter-spacing: -0.2px; }
+    .inv-meta { font-size: 10.5px; color: var(--muted); margin-top: 1px; }
+    .inv-rent { text-align: right; }
+    .inv-rent-pct { font-size: 14px; font-weight: 800; font-family: var(--mono); }
+    .inv-rent-pct.pos { color: var(--accent); }
+    .inv-rent-pct.neg { color: var(--danger); }
+    .inv-rent-abs { font-size: 10px; color: var(--muted); margin-top: 1px; font-family: var(--mono); }
+    .inv-item-grid {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 8px;
+      padding-top: 10px; border-top: 1px solid var(--border);
+    }
+    .inv-stat-label { font-size: 9px; color: var(--muted); font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; }
+    .inv-stat-value { font-size: 12.5px; font-weight: 700; color: var(--text); font-family: var(--mono); margin-top: 2px; }
+    .inv-footer { display: flex; gap: 6px; margin-top: 10px; }
+
+    /* ─── Portafolio ─── */
+    .port-hero {
+      margin: 0 20px 14px;
+      background: linear-gradient(135deg, #0c1018 0%, #10141f 45%, #1c1710 100%);
+      border: 1px solid rgba(205,161,73,0.22);
+      border-radius: var(--radius); padding: 18px;
+      box-shadow: var(--shadow-sm);
+    }
+    .port-hero-label { font-size: 10px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: rgba(255,255,255,0.5); margin-bottom: 6px; }
+    .port-hero-value { font-size: 28px; font-weight: 800; letter-spacing: -1px; color: #fff; font-family: var(--mono); }
+    .port-hero-sub { font-size: 12px; margin-top: 6px; font-weight: 700; font-family: var(--mono); }
+    .port-hero-sub.pos { color: var(--accent); }
+    .port-hero-sub.neg { color: var(--danger); }
+    .port-mini-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 14px; }
+
+    .port-dist-card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 16px;
+      box-shadow: var(--shadow-sm);
+    }
+    .port-dist-title { font-size: 10px; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 12px; }
+    .port-dist-row { display: flex; align-items: center; gap: 10px; margin-bottom: 9px; font-size: 12px; }
+    .port-dist-row:last-child { margin-bottom: 0; }
+    .port-dist-dot { width: 9px; height: 9px; border-radius: 50%; flex-shrink: 0; }
+    .port-dist-name { flex: 1; color: var(--text-dim); font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .port-dist-pct { font-weight: 800; font-family: var(--mono); color: var(--text); }
+    .port-donut-wrap { display: flex; align-items: center; justify-content: center; margin-bottom: 14px; }
+
+    .port-top-item {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 10px 0; border-bottom: 1px solid var(--border);
+      font-size: 12px;
+    }
+    .port-top-item:last-child { border-bottom: none; padding-bottom: 0; }
+    .port-top-name { font-weight: 700; color: var(--text); }
+    .port-top-ticker { font-size: 10px; color: var(--muted); }
+  </style>
+</head>
+<body>
+
+<!-- Símbolo del logo Iván Finanzas (reutilizado vía <use>) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="logoMark" viewBox="0 0 100 100">
+      <defs>
+        <linearGradient id="logoGoldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#f0d488"/>
+          <stop offset="55%" stop-color="#cda149"/>
+          <stop offset="100%" stop-color="#a9843a"/>
+        </linearGradient>
+        <linearGradient id="logoNavyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#7686ad"/>
+          <stop offset="100%" stop-color="#4a5670"/>
+        </linearGradient>
+      </defs>
+      <polygon points="17,20 33,20 26,29 19,29" fill="url(#logoGoldGrad)"/>
+      <rect x="20" y="29" width="8" height="51" rx="2" fill="url(#logoGoldGrad)"/>
+      <rect x="39" y="20" width="9" height="60" rx="2" fill="url(#logoNavyGrad)"/>
+      <polygon points="39,20 80,20 71,30 39,30" fill="url(#logoNavyGrad)"/>
+      <polygon points="39,45 68,45 60,55 39,55" fill="url(#logoNavyGrad)"/>
+      <rect x="75" y="63" width="6.5" height="17" rx="1.5" fill="url(#logoGoldGrad)"/>
+      <rect x="84" y="52" width="6.5" height="28" rx="1.5" fill="url(#logoGoldGrad)"/>
+      <rect x="93" y="39" width="6.5" height="41" rx="1.5" fill="url(#logoGoldGrad)"/>
+      <path d="M39,89 Q68,100 96,72" fill="none" stroke="url(#logoGoldGrad)" stroke-width="3.4" stroke-linecap="round"/>
+    </symbol>
+  </defs>
+</svg>
+
+<!-- Pantalla de carga -->
+<div id="splashScreen">
+  <div class="logo-tile"><svg class="logo-mark"><use href="#logoMark"/></svg></div>
+  <div class="splash-word">
+    <div class="name">IVÁN <span>FINANZAS</span></div>
+    <div class="tagline">Organizo · Invierto · Construyo libertad</div>
+  </div>
+</div>
+
+<!-- Barra superior de marca -->
+<div class="brand-bar">
+  <div class="logo-tile"><svg class="logo-mark"><use href="#logoMark"/></svg></div>
+  <div class="brand-word"><b>Iván</b><span>Finanzas</span></div>
+  <div class="brand-bar-tagline">Organizo · Invierto · Construyo libertad</div>
+</div>
+
+<!-- Toast -->
+<div class="toast" id="toast"></div>
+
+<!-- Modal Edición Gasto Semanal -->
+<div class="modal-overlay" id="modalOverlay">
+  <div class="modal">
+    <div class="modal-header">
+      <span class="modal-title">Editar Gasto</span>
+      <button class="modal-close" onclick="cerrarModal()">✕</button>
+    </div>
+    <div class="form-row">
+      <label class="form-label">Cantidad</label>
+      <div class="amount-wrap">
+        <span class="amount-prefix">$</span>
+        <input class="form-input" type="number" id="editCantidad" placeholder="0" inputmode="numeric" />
+      </div>
+    </div>
+    <div class="form-row">
+      <label class="form-label">Categoría</label>
+      <select class="form-input" id="editCategoria"></select>
+    </div>
+    <div class="form-row">
+      <label class="form-label">Nota</label>
+      <input class="form-input" type="text" id="editNota" placeholder="Descripción..." />
+    </div>
+    <div class="form-row">
+      <label class="form-label">Fecha</label>
+      <input class="form-input" type="date" id="editFecha" />
+    </div>
+    <div class="modal-actions">
+      <button class="btn-danger" onclick="eliminarGastoModal()">🗑 Eliminar</button>
+      <button class="btn-save" onclick="guardarEdicion()">Guardar</button>
+    </div>
+  </div>
+</div>
+
+<!-- Modal Ahorro: Crear/Editar -->
+<div class="modal-overlay" id="modalAhorro">
+  <div class="modal">
+    <div class="modal-header">
+      <span class="modal-title" id="modalAhorroTitulo">Nuevo fondo</span>
+      <button class="modal-close" onclick="cerrarModalAhorro()">✕</button>
+    </div>
+    <div class="form-row">
+      <label class="form-label">Nombre</label>
+      <input class="form-input" type="text" id="ahorroNombre" placeholder="Ej: Fondo de emergencia" />
+    </div>
+    <div class="form-row">
+      <label class="form-label">Tipo</label>
+      <select class="form-input" id="ahorroTipo">
+        <option>Fondo de emergencia</option><option>CDT</option><option>Cuenta de alto rendimiento</option>
+        <option>ETF</option><option>Acciones</option><option>Criptomonedas</option>
+        <option>Vivienda</option><option>Viaje</option><option>Negocio</option>
+        <option>Retiro</option><option>Educación</option><option>Vehículo</option>
+        <option>Ahorro general</option><option>Otro</option>
+      </select>
+    </div>
+    <div class="form-grid">
+      <div class="form-row" style="margin:0">
+        <label class="form-label">Objetivo ($)</label>
+        <div class="amount-wrap">
+          <span class="amount-prefix">$</span>
+          <input class="form-input" type="number" id="ahorroObjetivo" placeholder="0" inputmode="numeric" />
+        </div>
+      </div>
+      <div class="form-row" style="margin:0">
+        <label class="form-label">Actual ($)</label>
+        <div class="amount-wrap">
+          <span class="amount-prefix">$</span>
+          <input class="form-input" type="number" id="ahorroActual" placeholder="0" inputmode="numeric" />
+        </div>
+      </div>
+    </div>
+    <div class="form-row" style="margin-top:10px">
+      <label class="form-label">Fecha objetivo (opcional)</label>
+      <input class="form-input" type="date" id="ahorroFechaObj" />
+    </div>
+    <div class="form-row">
+      <label class="form-label">Color</label>
+      <select class="form-input" id="ahorroColor">
+        <option value="#3dd9b3">Verde esmeralda</option>
+        <option value="#7c85f5">Índigo</option>
+        <option value="#f5a623">Ámbar</option>
+        <option value="#f06060">Coral</option>
+        <option value="#f5c842">Dorado</option>
+        <option value="#60c0f0">Azul cielo</option>
+        <option value="#c060f0">Violeta</option>
+      </select>
+    </div>
+    <div class="form-row">
+      <label class="form-label">Descripción (opcional)</label>
+      <input class="form-input" type="text" id="ahorroDesc" placeholder="Meta o descripción..." />
+    </div>
+    <div class="modal-actions">
+      <button class="btn-danger" id="btnElimAhorro" onclick="eliminarAhorro()" style="display:none">🗑</button>
+      <button class="btn-save" onclick="guardarAhorro()">Guardar</button>
+    </div>
+  </div>
+</div>
+
+<!-- Modal Ahorro: Movimiento (añadir/retirar) -->
+<div class="modal-overlay" id="modalMovAhorro">
+  <div class="modal">
+    <div class="modal-header">
+      <span class="modal-title" id="modalMovTitulo">Añadir dinero</span>
+      <button class="modal-close" onclick="cerrarModalMov()">✕</button>
+    </div>
+    <div class="form-row">
+      <label class="form-label">Cantidad ($)</label>
+      <div class="amount-wrap">
+        <span class="amount-prefix">$</span>
+        <input class="form-input" type="number" id="movCantidad" placeholder="0" inputmode="numeric" />
+      </div>
+    </div>
+    <div class="form-row">
+      <label class="form-label">Nota (opcional)</label>
+      <input class="form-input" type="text" id="movNota" placeholder="Descripción..." />
+    </div>
+    <div class="modal-actions">
+      <button class="btn-save" onclick="confirmarMovimiento()">Confirmar</button>
+    </div>
+  </div>
+</div>
+
+<!-- Modal Inversión: Crear/Editar -->
+<div class="modal-overlay" id="modalInversion">
+  <div class="modal">
+    <div class="modal-header">
+      <span class="modal-title" id="modalInversionTitulo">Nueva inversión</span>
+      <button class="modal-close" onclick="cerrarModalInversion()">✕</button>
+    </div>
+    <div class="form-row">
+      <label class="form-label">Nombre</label>
+      <input class="form-input" type="text" id="invNombre" placeholder="Ej: Vanguard FTSE All-World" />
+    </div>
+    <div class="form-grid">
+      <div class="form-row" style="margin:0">
+        <label class="form-label">Ticker (opcional)</label>
+        <input class="form-input" type="text" id="invTicker" placeholder="Ej: VWCE" />
+      </div>
+      <div class="form-row" style="margin:0">
+        <label class="form-label">Categoría</label>
+        <select class="form-input" id="invCategoria">
+          <option>ETF</option><option>Acciones</option><option>Fondo</option>
+          <option>CDT</option><option>Bonos</option><option>Criptomonedas</option>
+          <option>Efectivo invertido</option><option>Otro</option>
+        </select>
+      </div>
+    </div>
+    <div class="form-grid" style="margin-top:10px">
+      <div class="form-row" style="margin:0">
+        <label class="form-label">Plataforma</label>
+        <input class="form-input" type="text" id="invPlataforma" placeholder="Ej: Trii, Interactive Brokers" />
+      </div>
+      <div class="form-row" style="margin:0">
+        <label class="form-label">Moneda</label>
+        <select class="form-input" id="invMoneda">
+          <option>COP</option><option>USD</option><option>EUR</option>
+        </select>
+      </div>
+    </div>
+    <div class="form-grid" style="margin-top:10px">
+      <div class="form-row" style="margin:0">
+        <label class="form-label">Cantidad</label>
+        <input class="form-input" type="number" id="invCantidad" placeholder="0" inputmode="decimal" step="any" />
+      </div>
+      <div class="form-row" style="margin:0">
+        <label class="form-label">Comisión total ($)</label>
+        <div class="amount-wrap">
+          <span class="amount-prefix">$</span>
+          <input class="form-input" type="number" id="invComision" placeholder="0" inputmode="numeric" />
+        </div>
+      </div>
+    </div>
+    <div class="form-grid" style="margin-top:10px">
+      <div class="form-row" style="margin:0">
+        <label class="form-label">Precio promedio compra</label>
+        <div class="amount-wrap">
+          <span class="amount-prefix">$</span>
+          <input class="form-input" type="number" id="invPrecioProm" placeholder="0" inputmode="decimal" step="any" />
+        </div>
+      </div>
+      <div class="form-row" style="margin:0">
+        <label class="form-label">Precio actual</label>
+        <div class="amount-wrap">
+          <span class="amount-prefix">$</span>
+          <input class="form-input" type="number" id="invPrecioActual" placeholder="0" inputmode="decimal" step="any" />
+        </div>
+      </div>
+    </div>
+    <div class="form-row" style="margin-top:10px">
+      <label class="form-label">Fecha de compra</label>
+      <input class="form-input" type="date" id="invFecha" />
+    </div>
+    <div class="form-row">
+      <label class="form-label">Observaciones (opcional)</label>
+      <input class="form-input" type="text" id="invObs" placeholder="Notas, estrategia, sector..." />
+    </div>
+    <div class="modal-actions">
+      <button class="btn-danger" id="btnElimInversion" onclick="eliminarInversion()" style="display:none">🗑</button>
+      <button class="btn-save" onclick="guardarInversion()">Guardar</button>
+    </div>
+  </div>
+</div>
+
+<!-- Modal Inversión: Actualizar precio -->
+<div class="modal-overlay" id="modalPrecioInv">
+  <div class="modal">
+    <div class="modal-header">
+      <span class="modal-title">Actualizar precio actual</span>
+      <button class="modal-close" onclick="cerrarModalPrecioInv()">✕</button>
+    </div>
+    <div class="form-row">
+      <label class="form-label">Nuevo precio actual</label>
+      <div class="amount-wrap">
+        <span class="amount-prefix">$</span>
+        <input class="form-input" type="number" id="nuevoPrecioActual" placeholder="0" inputmode="decimal" step="any" />
+      </div>
+    </div>
+    <div class="modal-actions">
+      <button class="btn-save" onclick="confirmarActualizarPrecio()">Guardar precio</button>
+    </div>
+  </div>
+</div>
+
+<!-- Modal Pasivo: Crear/Editar -->
+<div class="modal-overlay" id="modalPasivo">
+  <div class="modal">
+    <div class="modal-header">
+      <span class="modal-title" id="modalPasivoTitulo">Nuevo pasivo</span>
+      <button class="modal-close" onclick="cerrarModalPasivo()">✕</button>
+    </div>
+    <div class="form-row">
+      <label class="form-label">Nombre</label>
+      <input class="form-input" type="text" id="pasivoNombre" placeholder="Ej: Tarjeta de crédito Bancolombia" />
+    </div>
+    <div class="form-row">
+      <label class="form-label">Tipo</label>
+      <select class="form-input" id="pasivoTipo">
+        <option>Tarjeta de crédito</option><option>Préstamo personal</option>
+        <option>Préstamo vehicular</option><option>Hipoteca</option>
+        <option>Préstamo estudiantil</option><option>Otro</option>
+      </select>
+    </div>
+    <div class="form-grid">
+      <div class="form-row" style="margin:0">
+        <label class="form-label">Saldo actual ($)</label>
+        <div class="amount-wrap">
+          <span class="amount-prefix">$</span>
+          <input class="form-input" type="number" id="pasivoSaldo" placeholder="0" inputmode="numeric" />
+        </div>
+      </div>
+      <div class="form-row" style="margin:0">
+        <label class="form-label">Tasa interés % (opcional)</label>
+        <input class="form-input" type="number" id="pasivoTasa" placeholder="0" inputmode="decimal" step="any" />
+      </div>
+    </div>
+    <div class="form-row" style="margin-top:10px">
+      <label class="form-label">Cuota mensual (opcional)</label>
+      <div class="amount-wrap">
+        <span class="amount-prefix">$</span>
+        <input class="form-input" type="number" id="pasivoCuota" placeholder="0" inputmode="numeric" />
+      </div>
+    </div>
+    <div class="form-row">
+      <label class="form-label">Observaciones (opcional)</label>
+      <input class="form-input" type="text" id="pasivoObs" placeholder="Notas..." />
+    </div>
+    <div class="modal-actions">
+      <button class="btn-danger" id="btnElimPasivo" onclick="eliminarPasivo()" style="display:none">🗑</button>
+      <button class="btn-save" onclick="guardarPasivo()">Guardar</button>
+    </div>
+  </div>
+</div>
+
+<!-- Modal Gasto Fijo: Crear/Editar -->
+<div class="modal-overlay" id="modalGF">
+  <div class="modal">
+    <div class="modal-header">
+      <span class="modal-title" id="modalGFTitulo">Nuevo gasto fijo</span>
+      <button class="modal-close" onclick="cerrarModalGF()">✕</button>
+    </div>
+    <div class="form-row">
+      <label class="form-label">Nombre</label>
+      <input class="form-input" type="text" id="gfNombre" placeholder="Ej: Arriendo, Netflix..." />
+    </div>
+    <div class="form-row">
+      <label class="form-label">Categoría</label>
+      <select class="form-input" id="gfCategoria">
+        <option>Vivienda</option><option>Servicios</option><option>Internet</option>
+        <option>Celular</option><option>Gym</option><option>Streaming</option>
+        <option>Crédito</option><option>Transporte</option><option>Seguro</option>
+        <option>Mercado base</option><option>Salud</option><option>Educación</option><option>Otro</option>
+      </select>
+    </div>
+    <div class="form-grid">
+      <div class="form-row" style="margin:0">
+        <label class="form-label">Valor mensual ($)</label>
+        <div class="amount-wrap">
+          <span class="amount-prefix">$</span>
+          <input class="form-input" type="number" id="gfValor" placeholder="0" inputmode="numeric" />
+        </div>
+      </div>
+      <div class="form-row" style="margin:0">
+        <label class="form-label">Día de pago</label>
+        <input class="form-input" type="number" id="gfDia" placeholder="15" min="1" max="31" inputmode="numeric" />
+      </div>
+    </div>
+    <div class="form-row" style="margin-top:10px">
+      <label class="form-label">Método de pago (opcional)</label>
+      <select class="form-input" id="gfMetodo">
+        <option value="">Sin especificar</option>
+        <option>Débito automático</option><option>Tarjeta de crédito</option>
+        <option>Transferencia</option><option>Efectivo</option><option>PSE</option>
+      </select>
+    </div>
+    <div class="form-row" style="margin-top:10px">
+      <label class="form-label">Nota (opcional)</label>
+      <input class="form-input" type="text" id="gfNota" placeholder="Notas adicionales..." />
+    </div>
+    <div class="form-row">
+      <label class="form-label">¿A dónde va este pago cuando lo marco como pagado?</label>
+      <select class="form-input" id="gfDestino" onchange="actualizarDestinoGF()">
+        <option value="gasto">Solo un gasto fijo (no mueve nada más)</option>
+        <option value="deuda">💳 Es el pago de una deuda</option>
+        <option value="ahorro">🐷 Es un aporte a un fondo de ahorro/meta</option>
+        <option value="inversion">📈 Es un aporte a una inversión</option>
+      </select>
+    </div>
+    <div class="form-row" id="gfDestinoDeudaWrap" style="display:none">
+      <label class="form-label">¿Cuál deuda?</label>
+      <select class="form-input" id="gfDestinoDeuda"></select>
+    </div>
+    <div class="form-row" id="gfDestinoAhorroWrap" style="display:none">
+      <label class="form-label">¿Cuál fondo/meta?</label>
+      <select class="form-input" id="gfDestinoAhorro"></select>
+    </div>
+    <div class="form-row" id="gfDestinoInversionWrap" style="display:none">
+      <label class="form-label">¿Cuál inversión?</label>
+      <select class="form-input" id="gfDestinoInversion"></select>
+    </div>
+    <div class="modal-actions">
+      <button class="btn-danger" id="btnElimGF" onclick="eliminarGastoFijo()" style="display:none">🗑</button>
+      <button class="btn-save" onclick="guardarGastoFijo()">Guardar</button>
+    </div>
+  </div>
+</div>
+
+<!-- App -->
+<div class="app">
+
+  <!-- ══ Página: Inicio ══ -->
+  <div class="page active" id="page-inicio">
+    <div class="header">
+      <div class="header-top">
+        <div>
+          <div class="greeting">Hola, <span>Iván</span> 👋</div>
+          <div class="week-label" id="weekLabel">Cargando...</div>
+        </div>
+        <div class="header-actions">
+          <button class="icon-btn" onclick="irPagina('page-config')" title="Ajustes">⚙</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Banner Ciclo Financiero -->
+    <div class="ciclo-banner" id="cicloBanner">
+      <div class="ciclo-info-main">
+        <div class="ciclo-title"><span class="pulse-dot"></span>📅 Ciclo financiero activo</div>
+        <div class="ciclo-range" id="cicloRange">—</div>
+      </div>
+      <div class="ciclo-stat">
+        <div class="ciclo-stat-label">💼 Semana del ciclo</div>
+        <div class="ciclo-stat-value accent" id="cicloSemanaNum">—</div>
+      </div>
+      <div class="ciclo-stat">
+        <div class="ciclo-stat-label">🗓 Periodo actual</div>
+        <div class="ciclo-stat-value" id="cicloPeriodo">—</div>
+      </div>
+      <div class="ciclo-stat">
+        <div class="ciclo-stat-label">⏳ Próx. reinicio</div>
+        <div class="ciclo-stat-value warn" id="cicloProxReinicio">—</div>
+      </div>
+      <div class="ciclo-stat">
+        <div class="ciclo-stat-label">💰 Próx. pago</div>
+        <div class="ciclo-stat-value salary" id="cicloProxPago">—</div>
+      </div>
+    </div>
+
+    <!-- Patrimonio Neto (hero) -->
+    <div class="port-hero" style="margin:0 20px 14px">
+      <div class="port-hero-label">Patrimonio neto</div>
+      <div class="port-hero-value" id="inicioNetoValor">$0</div>
+      <div class="port-hero-sub" id="inicioNetoVariacion">—</div>
+    </div>
+
+    <!-- Patrimonio mini dashboard: Ahorro / Inversión / Deudas -->
+    <div class="patrimonio-grid" id="patrimonioGrid"></div>
+
+    <!-- Evolución del patrimonio neto -->
+    <div class="section" style="padding-top:0">
+      <div class="port-dist-card">
+        <div class="port-dist-title">Evolución del patrimonio neto</div>
+        <div class="sim-canvas-wrap"><canvas id="chartEvolucionNeto" height="120"></canvas></div>
+        <button class="btn-add-new" style="margin-top:12px;margin-bottom:0" onclick="guardarSnapshotNeto()">📌 Registrar patrimonio de este mes</button>
+        <div id="netoMejorPeorMes" style="margin-top:10px"></div>
+      </div>
+    </div>
+
+    <!-- Tarjetas resumen semanal -->
+    <div class="summary-grid">
+      <div class="summary-card main">
+        <div class="card-label">Presupuesto semanal</div>
+        <div class="card-value" id="presupTotal">$0</div>
+        <div class="card-sub" id="presupSub">Esta semana</div>
+        <button class="card-edit-btn" onclick="editarPresupuesto()">✏ Modificar</button>
+      </div>
+      <div class="summary-card">
+        <div class="card-label">Gastado</div>
+        <div class="card-value" id="totalGastado">$0</div>
+      </div>
+      <div class="summary-card">
+        <div class="card-label">Disponible</div>
+        <div class="card-value" id="saldoDisponible">$0</div>
+      </div>
+    </div>
+
+    <!-- Barra progreso semanal -->
+    <div class="progress-wrap">
+      <div class="progress-header">
+        <span class="progress-label" id="progressLabel">100% disponible</span>
+        <span class="progress-pct" id="progressPct">100%</span>
+      </div>
+      <div class="progress-bar-bg">
+        <div class="progress-bar-fill" id="progressBar" style="width:100%;background:var(--success)"></div>
+      </div>
+    </div>
+
+    <!-- Insights -->
+    <div class="insights">
+      <div class="insight-chip">
+        <div class="label">Gastos hoy</div>
+        <div class="value" id="insightHoy">$0</div>
+      </div>
+      <div class="insight-chip">
+        <div class="label">Transacciones</div>
+        <div class="value" id="insightNum">0</div>
+      </div>
+      <div class="insight-chip">
+        <div class="label">GF pendientes</div>
+        <div class="value" id="insightGFPend">—</div>
+      </div>
+      <div class="insight-chip">
+        <div class="label">Mayor gasto</div>
+        <div class="value" id="insightMayorGasto">—</div>
+      </div>
+    </div>
+
+    <!-- Mini chart gastos semanal -->
+    <div class="mini-chart-wrap">
+      <div class="mini-chart-card">
+        <div class="mini-chart-title">Gastos por categoría · Esta semana</div>
+        <canvas id="chartCategorias" height="100"></canvas>
+      </div>
+    </div>
+
+    <!-- Formulario añadir gasto -->
+    <div class="section">
+      <div class="section-title">Registrar gasto</div>
+      <div class="form-card">
+        <div class="form-row">
+          <div class="amount-wrap">
+            <span class="amount-prefix">$</span>
+            <input class="form-input" type="number" id="inputCantidad" placeholder="Cantidad" inputmode="numeric" />
+          </div>
+        </div>
+        <div class="form-row">
+          <select class="form-input" id="inputCategoria"></select>
+        </div>
+        <div class="form-grid">
+          <div class="form-row" style="margin:0">
+            <input class="form-input" type="text" id="inputNota" placeholder="Nota (opcional)" />
+          </div>
+          <div class="form-row" style="margin:0">
+            <input class="form-input" type="date" id="inputFecha" />
+          </div>
+        </div>
+        <div class="form-row">
+          <button class="btn-primary" onclick="agregarGasto()">+ Registrar gasto</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Lista de gastos -->
+    <div class="section">
+      <div class="section-title">Gastos de esta semana</div>
+      <div class="gastos-lista" id="gastosLista">
+        <div class="empty-state">
+          <div class="icon">💸</div>
+          <p>Sin gastos registrados.<br>¡Empieza registrando tu primer gasto!</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══ Página: Ahorro e Inversión ══ -->
+  <div class="page" id="page-ahorro">
+    <div class="header">
+      <div class="header-top">
+        <div>
+          <div class="greeting">💎 <span>Patrimonio</span></div>
+          <div class="week-label">Ahorro, inversiones y portafolio</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Subtabs -->
+    <div class="subtabs">
+      <button class="subtab active" id="subtab-ahorro" onclick="irSubtab('ahorro')">Ahorro</button>
+      <button class="subtab" id="subtab-inversiones" onclick="irSubtab('inversiones')">Inversiones</button>
+      <button class="subtab" id="subtab-portafolio" onclick="irSubtab('portafolio')">Portafolio</button>
+    </div>
+
+    <!-- ═══ SUBPÁGINA: AHORRO (existente, intacta) ═══ -->
+    <div class="subpage active" id="sub-ahorro">
+      <!-- Resumen ahorro -->
+      <div class="ahorro-hero" id="ahorroHero"></div>
+
+      <div class="section">
+        <div class="section-title">Fondos activos</div>
+        <button class="btn-add-new" onclick="abrirModalAhorro()">+ Crear nuevo fondo o meta</button>
+        <div class="ahorro-list" id="ahorroLista"></div>
+      </div>
+
+      <!-- Comparación entre metas -->
+      <div class="section">
+        <div class="port-dist-card">
+          <div class="port-dist-title">Comparación entre metas</div>
+          <div id="metasComparacion"></div>
+        </div>
+      </div>
+
+      <!-- Simulador -->
+      <div class="section">
+        <div class="section-title">Simulador de crecimiento</div>
+        <div class="simulador-card">
+          <div class="form-row">
+            <label class="form-label">Aporte mensual ($)</label>
+            <div class="amount-wrap">
+              <span class="amount-prefix">$</span>
+              <input class="form-input" type="number" id="simAporte" placeholder="500000" inputmode="numeric" />
+            </div>
+          </div>
+          <div class="form-grid">
+            <div class="form-row" style="margin:0">
+              <label class="form-label">Rentabilidad anual (%)</label>
+              <input class="form-input" type="number" id="simRenta" placeholder="10" inputmode="decimal" />
+            </div>
+            <div class="form-row" style="margin:0">
+              <label class="form-label">Años</label>
+              <input class="form-input" type="number" id="simAnios" placeholder="20" inputmode="numeric" />
+            </div>
+          </div>
+          <div class="form-row">
+            <button class="btn-primary" onclick="calcularSimulador()">Calcular proyección</button>
+          </div>
+          <div class="sim-resultado" id="simResultado" style="display:none">
+            <div class="sim-result-grid">
+              <div class="sim-result-item">
+                <div class="sim-result-label">Aportado</div>
+                <div class="sim-result-val salary" id="simCapital">—</div>
+              </div>
+              <div class="sim-result-item">
+                <div class="sim-result-label">Intereses</div>
+                <div class="sim-result-val accent" id="simIntereses">—</div>
+              </div>
+              <div class="sim-result-item">
+                <div class="sim-result-label">Patrimonio final</div>
+                <div class="sim-result-val gold" id="simTotal">—</div>
+              </div>
+            </div>
+            <div class="sim-canvas-wrap">
+              <canvas id="chartSimulador" height="130"></canvas>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ═══ SUBPÁGINA: INVERSIONES (nuevo) ═══ -->
+    <div class="subpage" id="sub-inversiones">
+      <div class="section" style="padding-top:2px">
+        <div class="section-title">Cartera de inversiones</div>
+        <button class="btn-add-new" onclick="abrirModalInversion()">+ Registrar inversión</button>
+        <div class="inv-lista" id="inversionesLista"></div>
+      </div>
+    </div>
+
+    <!-- ═══ SUBPÁGINA: PORTAFOLIO (nuevo) ═══ -->
+    <div class="subpage" id="sub-portafolio">
+      <div class="port-hero">
+        <div class="port-hero-label">Valor total de la cartera</div>
+        <div class="port-hero-value" id="portValorTotal">$0</div>
+        <div class="port-hero-sub" id="portRentTotal">—</div>
+        <div class="port-mini-grid">
+          <div class="pat-card" style="background:rgba(255,255,255,0.04);border-color:rgba(255,255,255,0.08)">
+            <div class="pat-card-label" style="color:rgba(255,255,255,0.5)">Invertido</div>
+            <div class="pat-card-value" style="color:#fff" id="portInvertido">$0</div>
+          </div>
+          <div class="pat-card" style="background:rgba(255,255,255,0.04);border-color:rgba(255,255,255,0.08)">
+            <div class="pat-card-label" style="color:rgba(255,255,255,0.5)">Ganancia/Pérdida</div>
+            <div class="pat-card-value" style="color:#fff" id="portGanancia">$0</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="section" style="padding-top:2px">
+        <div class="port-dist-card">
+          <div class="port-dist-title">Tu ahorro y en qué instrumento está</div>
+          <div id="portAhorroInstrumentos"></div>
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="port-dist-card" style="margin-bottom:10px">
+          <div class="port-dist-title">Distribución por tipo de activo</div>
+          <div class="port-donut-wrap"><canvas id="chartDonutCategoria" width="140" height="140"></canvas></div>
+          <div id="portDistCategoria"></div>
+        </div>
+        <div class="port-dist-card" style="margin-bottom:10px">
+          <div class="port-dist-title">Distribución por moneda</div>
+          <div id="portDistMoneda"></div>
+        </div>
+        <div class="port-dist-card" style="margin-bottom:10px">
+          <div class="port-dist-title">Distribución por plataforma</div>
+          <div id="portDistPlataforma"></div>
+        </div>
+        <div class="port-dist-card">
+          <div class="port-dist-title">Mejor y peor posición</div>
+          <div id="portTopPosiciones"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══ Página: Deudas (independiente, alimenta el Patrimonio Neto) ══ -->
+  <div class="page" id="page-deudas">
+    <div class="header">
+      <div class="header-top">
+        <div>
+          <div class="greeting">💳 <span>Deudas</span></div>
+          <div class="week-label">Tus pasivos y préstamos</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section" style="padding-top:2px">
+      <div class="section-title">Pasivos activos</div>
+      <button class="btn-add-new" onclick="abrirModalPasivo()">+ Registrar pasivo</button>
+      <div class="inv-lista" id="pasivosLista"></div>
+    </div>
+  </div>
+
+  <!-- ══ Página: Gastos Fijos ══ -->
+  <div class="page" id="page-gastos-fijos">
+    <div class="header">
+      <div class="header-top">
+        <div>
+          <div class="greeting">📋 <span>Presupuesto</span></div>
+          <div class="week-label" id="gfMesLabel">Ingreso mensual y pagos recurrentes</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Ingreso mensual -->
+    <div class="port-hero">
+      <div class="port-hero-label">Ingreso mensual</div>
+      <div class="port-hero-value" id="ingresoMensualValor">$0</div>
+      <div class="port-hero-sub" id="disponibleDespuesFijos">—</div>
+      <button class="card-edit-btn" style="margin-top:12px" onclick="editarIngresoMensual()">✏ Modificar</button>
+    </div>
+
+    <!-- Alertas -->
+    <div id="gfAlertas"></div>
+
+    <!-- Resumen visual -->
+    <div class="gf-resumen">
+      <div class="gf-resumen-grid">
+        <div class="gf-stat">
+          <div class="gf-stat-label">Total mensual</div>
+          <div class="gf-stat-value salary" id="gfTotal">$0</div>
+        </div>
+        <div class="gf-stat">
+          <div class="gf-stat-label">Pagado</div>
+          <div class="gf-stat-value accent" id="gfPagado">$0</div>
+        </div>
+        <div class="gf-stat">
+          <div class="gf-stat-label">Pendiente</div>
+          <div class="gf-stat-value warn" id="gfPendiente">$0</div>
+        </div>
+        <div class="gf-stat">
+          <div class="gf-stat-label">Completado</div>
+          <div class="gf-stat-value accent" id="gfPct">0%</div>
+        </div>
+      </div>
+      <div class="gf-progress-wrap">
+        <div class="gf-progress-label">
+          <span id="gfProgressLabel">Progreso de pagos</span>
+          <span id="gfProgressPct">0%</span>
+        </div>
+        <div class="progress-bar-bg">
+          <div class="progress-bar-fill" id="gfProgressBar" style="width:0%;background:var(--accent)"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-title">Gastos del mes</div>
+      <button class="btn-add-new" onclick="abrirModalGF()">+ Agregar gasto fijo</button>
+      <div class="gf-lista" id="gfLista"></div>
+    </div>
+  </div>
+
+  <!-- ══ Página: Historial ══ -->
+  <div class="page" id="page-historial">
+    <div class="header">
+      <div class="header-top">
+        <div>
+          <div class="greeting">Historial</div>
+          <div class="week-label">Semanas anteriores por ciclo</div>
+        </div>
+      </div>
+    </div>
+    <div class="section" style="padding-top:20px">
+      <div class="historial-list" id="historialLista">
+        <div class="empty-state">
+          <div class="icon">📅</div>
+          <p>Sin historial aún.<br>Las semanas pasadas aparecerán aquí.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══ Página: Configuración ══ -->
+  <div class="page" id="page-config">
+    <div class="header">
+      <div class="header-top">
+        <div>
+          <div class="greeting">Ajustes</div>
+          <div class="week-label">Configuración de tu app</div>
+        </div>
+      </div>
+    </div>
+    <div class="section" style="padding-top:20px">
+      <div class="section-title">Preferencias</div>
+      <div class="config-card">
+        <div class="config-row">
+          <div>
+            <div class="config-label">Tema oscuro</div>
+            <div class="config-sublabel">Cambiar apariencia visual</div>
+          </div>
+          <label class="toggle">
+            <input type="checkbox" id="toggleTema" onchange="cambiarTema(this.checked)">
+            <span class="slider"></span>
+          </label>
+        </div>
+        <div class="config-row">
+          <div>
+            <div class="config-label">Presupuesto por defecto</div>
+            <div class="config-sublabel" id="configPresupLabel">$ 250,000 / semana</div>
+          </div>
+          <button class="icon-btn" onclick="editarPresupuestoDefault()">✏</button>
+        </div>
+        <div class="config-row">
+          <div>
+            <div class="config-label">Día de cobro</div>
+            <div class="config-sublabel" id="configDiaCobro">Día 22 de cada mes</div>
+          </div>
+          <button class="icon-btn" onclick="editarDiaCobro()">✏</button>
+        </div>
+      </div>
+
+      <div class="section-title" style="margin-top:8px">Datos</div>
+      <button class="btn-export" onclick="exportarExcelCompleto()">📊 Exportar todo a Excel (.xlsx)</button>
+      <button class="btn-export" onclick="exportarCSV()">📥 Exportar gastos actuales (CSV)</button>
+      <button class="btn-export" onclick="exportarHistorialCSV()">📥 Exportar historial completo (CSV)</button>
+      <button class="btn-reset" onclick="reiniciarSemana()">🔄 Reiniciar semana manualmente</button>
+
+      <div class="section-title" style="margin-top:16px">Acerca de</div>
+      <div class="config-card">
+        <div class="config-row">
+          <div>
+            <div class="config-label">Iván Finanzas</div>
+            <div class="config-sublabel">Control financiero personal · v4.0</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div><!-- /app -->
+
+<!-- Navegación inferior -->
+<nav class="nav-tabs">
+  <button class="nav-tab active" id="tab-inicio" onclick="irPagina('page-inicio')">
+    <span class="tab-icon">🏠</span>Inicio
+  </button>
+  <button class="nav-tab" id="tab-gastos-fijos" onclick="irPagina('page-gastos-fijos')">
+    <span class="tab-icon">📋</span>Presupuesto
+  </button>
+  <button class="nav-tab" id="tab-ahorro" onclick="irPagina('page-ahorro')">
+    <span class="tab-icon">💰</span>Ahorro
+  </button>
+  <button class="nav-tab" id="tab-deudas" onclick="irPagina('page-deudas')">
+    <span class="tab-icon">💳</span>Deudas
+  </button>
+  <button class="nav-tab" id="tab-historial" onclick="irPagina('page-historial')">
+    <span class="tab-icon">📊</span>Historial
+  </button>
+  <button class="nav-tab" id="tab-config" onclick="irPagina('page-config')">
+    <span class="tab-icon">⚙️</span>Ajustes
+  </button>
+</nav>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+<script>
+/* ══════════════════════════════════════════════
+   CONFIGURACIÓN INICIAL
+══════════════════════════════════════════════ */
+const CONFIG_DEFAULT = {
+  nombre: 'Iván',
+  moneda: 'COP',
+  simbolo: '$',
+  presupuestoDefault: 250000,
+  ingresoMensual: 4000000,
+  diaCobro: 22,
+  tema: 'dark',
+  categorias: [
+    { nombre: 'Supermercado', emoji: '🛒' },
+    { nombre: 'Transporte',   emoji: '🚌' },
+    { nombre: 'Ocio',         emoji: '🎮' },
+    { nombre: 'Comer fuera',  emoji: '🍔' },
+    { nombre: 'Servicios',    emoji: '💡' },
+    { nombre: 'Salud',        emoji: '💊' },
+    { nombre: 'Mascotas',     emoji: '🐾' },
+    { nombre: 'Ropa',         emoji: '👕' },
+    { nombre: 'Inversiones',  emoji: '📈' },
+    { nombre: 'Ahorro',       emoji: '🐷' },
+    { nombre: 'Gym',          emoji: '🏋️' },
+    { nombre: 'Hogar',        emoji: '🏠' },
+    { nombre: 'Otros',        emoji: '📦' },
+  ]
+};
+
+let config       = {};
+let semanaActual = {};
+let historial    = [];
+let gastoEditandoId = null;
+
+// Nuevas estructuras de datos
+let ahorrosInversiones = []; // fondos de ahorro/inversión
+let gastosFijos        = []; // gastos fijos mensuales
+let historialPagos     = []; // historial de pagos mensuales GF
+let inversiones        = []; // cartera de inversiones (posiciones individuales)
+let pasivos            = []; // deudas / pasivos
+let historialPatrimonio= []; // snapshots mensuales de patrimonio neto
+
+// Variables de estado modales
+let ahorroEditandoId  = null;
+let movAhorroId       = null;
+let movTipo           = null; // 'add' | 'withdraw'
+let gfEditandoId      = null;
+let invEditandoId     = null;
+let precioInvEditandoId = null;
+let pasivoEditandoId  = null;
+let subtabActual      = 'ahorro';
+
+/* ══════════════════════════════════════════════
+   UTILIDADES BASE (idénticas a v2)
+══════════════════════════════════════════════ */
+const formatCOP = n => `$${Math.abs(n).toLocaleString('es-CO')}`;
+
+const fechaStr = d => {
+  const y = d.getFullYear();
+  const m = String(d.getMonth()+1).padStart(2,'0');
+  const dd = String(d.getDate()).padStart(2,'0');
+  return `${y}-${m}-${dd}`;
+};
+
+const parseFecha = str => {
+  const [y,m,d] = str.split('-').map(Number);
+  return new Date(y, m-1, d, 0, 0, 0, 0);
+};
+
+const fechaLegible = str => {
+  const d = parseFecha(str);
+  return d.toLocaleDateString('es-CO', { day:'numeric', month:'short' });
+};
+
+const fechaLegibleLarga = str => {
+  const d = parseFecha(str);
+  return d.toLocaleDateString('es-CO', { day:'numeric', month:'short', year:'numeric' });
+};
+
+const genId = () => Date.now().toString(36) + Math.random().toString(36).slice(2,6);
+
+const getEmojiCat = nombre => {
+  const cat = config.categorias?.find(c => c.nombre === nombre);
+  return cat ? cat.emoji : '📦';
+};
+
+const mesActualStr = () => {
+  const n = new Date();
+  return `${n.getFullYear()}-${String(n.getMonth()+1).padStart(2,'0')}`;
+};
+
+/* ══════════════════════════════════════════════
+   LÓGICA DE CICLO FINANCIERO (INTACTA)
+══════════════════════════════════════════════ */
+const obtenerInicioCiclo = (fecha = new Date()) => {
+  const dia = fecha.getDate(), mes = fecha.getMonth(), año = fecha.getFullYear();
+  const diaCobro = config.diaCobro || 22;
+  if (dia >= diaCobro) return new Date(año, mes, diaCobro, 0,0,0,0);
+  if (mes === 0)       return new Date(año-1, 11, diaCobro, 0,0,0,0);
+  return new Date(año, mes-1, diaCobro, 0,0,0,0);
+};
+
+const obtenerFinCiclo = inicioCiclo => {
+  const diaCobro = config.diaCobro || 22;
+  let mes = inicioCiclo.getMonth() + 1, año = inicioCiclo.getFullYear();
+  if (mes > 11) { mes = 0; año++; }
+  const proxCobro = new Date(año, mes, diaCobro, 0,0,0,0);
+  const fin = new Date(proxCobro);
+  fin.setDate(fin.getDate() - 1);
+  return fin;
+};
+
+const calcularSemanaFinanciera = (fecha = new Date()) => {
+  const inicioCiclo = obtenerInicioCiclo(fecha);
+  const finCiclo    = obtenerFinCiclo(inicioCiclo);
+  const diffTotal   = Math.floor((finCiclo - inicioCiclo) / 86400000) + 1;
+  const totalSemanas= Math.ceil(diffTotal / 7);
+  const diaEnCiclo  = Math.floor((fecha - inicioCiclo) / 86400000);
+  const semanaIdx   = Math.floor(diaEnCiclo / 7);
+  const inicioSem   = new Date(inicioCiclo);
+  inicioSem.setDate(inicioSem.getDate() + semanaIdx * 7);
+  const finSemCalc  = new Date(inicioSem);
+  finSemCalc.setDate(finSemCalc.getDate() + 6);
+  const finSem = finSemCalc > finCiclo ? finCiclo : finSemCalc;
+  return {
+    numeroSemana: semanaIdx + 1, totalSemanas,
+    inicioSemana: fechaStr(inicioSem), finSemana: fechaStr(finSem),
+    inicioCiclo: fechaStr(inicioCiclo), finCiclo: fechaStr(finCiclo),
+  };
+};
+
+const diasParaProxReinicio = (fecha = new Date()) => {
+  const info = calcularSemanaFinanciera(fecha);
+  const finSem = parseFecha(info.finSemana);
+  const hoy = new Date(fecha.getFullYear(), fecha.getMonth(), fecha.getDate());
+  return Math.max(0, Math.floor((finSem - hoy) / 86400000));
+};
+
+const diasParaProxPago = (fecha = new Date()) => {
+  const diaCobro = config.diaCobro || 22;
+  const hoy = new Date(fecha.getFullYear(), fecha.getMonth(), fecha.getDate());
+  const dia = hoy.getDate();
+  if (dia === diaCobro) return 0;
+  let proxPago;
+  if (dia < diaCobro) {
+    proxPago = new Date(hoy.getFullYear(), hoy.getMonth(), diaCobro);
+  } else {
+    let mes = hoy.getMonth()+1, año = hoy.getFullYear();
+    if (mes > 11) { mes = 0; año++; }
+    proxPago = new Date(año, mes, diaCobro);
+  }
+  return Math.floor((proxPago - hoy) / 86400000);
+};
+
+/* ══════════════════════════════════════════════
+   VERIFICACIÓN SEMANAL (INTACTA)
+══════════════════════════════════════════════ */
+const verificarSemana = () => {
+  const hoy  = new Date();
+  const info = calcularSemanaFinanciera(hoy);
+  const inicioSemanaHoy = info.inicioSemana;
+
+  if (!semanaActual.inicioSemana) {
+    semanaActual = {
+      inicioSemana: inicioSemanaHoy, finSemana: info.finSemana,
+      numeroSemana: info.numeroSemana, inicioCiclo: info.inicioCiclo,
+      presupuesto: config.presupuestoDefault, gastos: []
+    };
+    guardarSemana(); return;
+  }
+  if (semanaActual.inicioSemana !== inicioSemanaHoy) {
+    // Calcular sobrante o excedente de la semana que termina
+    const totalGastadoAnterior = semanaActual.gastos.reduce((s,g) => s + g.cantidad, 0);
+    const sobrante = semanaActual.presupuesto - totalGastadoAnterior; // positivo=sobrante, negativo=excedido
+
+    historial.unshift({
+      inicioSemana: semanaActual.inicioSemana,
+      finSemana:    semanaActual.finSemana || semanaActual.inicioSemana,
+      numeroSemana: semanaActual.numeroSemana || 1,
+      inicioCiclo:  semanaActual.inicioCiclo || semanaActual.inicioSemana,
+      presupuesto:  semanaActual.presupuesto,
+      gastos:       [...semanaActual.gastos],
+      sobrante:     sobrante  // guardar sobrante en historial
+    });
+    guardarHistorial();
+
+    // Presupuesto nueva semana = base + sobrante anterior (puede ser negativo si se excedió)
+    const presupuestoNuevo = config.presupuestoDefault + sobrante;
+    semanaActual = {
+      inicioSemana: inicioSemanaHoy, finSemana: info.finSemana,
+      numeroSemana: info.numeroSemana, inicioCiclo: info.inicioCiclo,
+      presupuesto: Math.max(0, presupuestoNuevo), // nunca negativo
+      sobraAnterior: sobrante, // guardamos para mostrarlo en UI
+      gastos: []
+    };
+    guardarSemana();
+    const msg = sobrante >= 0
+      ? `🔄 Nueva semana · +${formatCOP(sobrante)} de sobrante incluido`
+      : `🔄 Nueva semana · ${formatCOP(Math.abs(sobrante))} de excedente descontado`;
+    mostrarToast(msg, sobrante >= 0 ? 'success' : 'warn');
+  } else {
+    semanaActual.finSemana   = info.finSemana;
+    semanaActual.numeroSemana= info.numeroSemana;
+    semanaActual.inicioCiclo = info.inicioCiclo;
+    guardarSemana();
+  }
+};
+
+/* ══════════════════════════════════════════════
+   VERIFICACIÓN MENSUAL GASTOS FIJOS
+   Reinicia el estado de pagos cada nuevo mes
+══════════════════════════════════════════════ */
+const verificarMesGF = () => {
+  const mesHoy = mesActualStr();
+  const mesGuardado = localStorage.getItem('gfMesActual');
+  if (mesGuardado && mesGuardado !== mesHoy) {
+    // Archivar mes anterior
+    const snapshot = gastosFijos.map(g => ({
+      id: g.id, nombre: g.nombre, valor: g.valor,
+      pagado: g.pagado, mes: mesGuardado
+    }));
+    historialPagos.unshift({ mes: mesGuardado, pagos: snapshot });
+    guardarHistorialPagos();
+    // Reiniciar estado de pagados
+    gastosFijos = gastosFijos.map(g => ({ ...g, pagado: false }));
+    guardarGastosFijos();
+    mostrarToast('🔄 Nuevo mes: gastos fijos reiniciados', 'success');
+  }
+  localStorage.setItem('gfMesActual', mesHoy);
+};
+
+/* ══════════════════════════════════════════════
+   PERSISTENCIA
+══════════════════════════════════════════════ */
+const guardarConfig        = () => localStorage.setItem('userConfig',      JSON.stringify(config));
+const guardarSemana        = () => localStorage.setItem('semanaActual',    JSON.stringify(semanaActual));
+const guardarHistorial     = () => localStorage.setItem('historial',       JSON.stringify(historial));
+const guardarAhorros       = () => localStorage.setItem('ahorrosInvers',   JSON.stringify(ahorrosInversiones));
+const guardarGastosFijos   = () => localStorage.setItem('gastosFijos',     JSON.stringify(gastosFijos));
+const guardarHistorialPagos= () => localStorage.setItem('historialPagos',  JSON.stringify(historialPagos));
+const guardarInversiones   = () => localStorage.setItem('carteraInversiones', JSON.stringify(inversiones));
+const guardarPasivos       = () => localStorage.setItem('pasivos',           JSON.stringify(pasivos));
+const guardarHistorialPatrimonio = () => localStorage.setItem('historialPatrimonio', JSON.stringify(historialPatrimonio));
+
+const cargarDatos = () => {
+  const c  = localStorage.getItem('userConfig');
+  const s  = localStorage.getItem('semanaActual');
+  const h  = localStorage.getItem('historial');
+  const a  = localStorage.getItem('ahorrosInvers');
+  const gf = localStorage.getItem('gastosFijos');
+  const hp = localStorage.getItem('historialPagos');
+  const iv = localStorage.getItem('carteraInversiones');
+  const ps = localStorage.getItem('pasivos');
+  const hpn= localStorage.getItem('historialPatrimonio');
+  config              = c  ? { ...CONFIG_DEFAULT, ...JSON.parse(c) } : { ...CONFIG_DEFAULT };
+  semanaActual        = s  ? JSON.parse(s)  : {};
+  historial           = h  ? JSON.parse(h)  : [];
+  ahorrosInversiones  = a  ? JSON.parse(a)  : [];
+  gastosFijos         = gf ? JSON.parse(gf) : [];
+  historialPagos      = hp ? JSON.parse(hp) : [];
+  inversiones         = iv ? JSON.parse(iv) : [];
+  pasivos             = ps ? JSON.parse(ps) : [];
+  historialPatrimonio = hpn? JSON.parse(hpn): [];
+};
+
+/* ══════════════════════════════════════════════
+   CÁLCULOS SEMANAL (INTACTOS)
+══════════════════════════════════════════════ */
+const calcTotalGastado = () => semanaActual.gastos.reduce((s,g) => s + g.cantidad, 0);
+const calcSaldo        = () => semanaActual.presupuesto - calcTotalGastado();
+const calcGastosHoy    = () => {
+  const hoy = fechaStr(new Date());
+  return semanaActual.gastos.filter(g => g.fecha === hoy).reduce((s,g) => s + g.cantidad, 0);
+};
+const calcCatMasFreqYMayor = () => {
+  if (!semanaActual.gastos.length) return { freq:'—', mayor:'—' };
+  const freq={}, mayor={};
+  semanaActual.gastos.forEach(g => {
+    freq[g.categoria]  = (freq[g.categoria]  || 0) + 1;
+    mayor[g.categoria] = (mayor[g.categoria] || 0) + g.cantidad;
+  });
+  const catFreq  = Object.entries(freq).sort((a,b)=>b[1]-a[1])[0][0];
+  const catMayor = Object.entries(mayor).sort((a,b)=>b[1]-a[1])[0][0];
+  return { freq: catFreq, mayor: catMayor };
+};
+
+/* ══════════════════════════════════════════════
+   CÁLCULOS PATRIMONIO
+══════════════════════════════════════════════ */
+const calcPatrimonio = () => {
+  const totalAhorrado  = ahorrosInversiones
+    .filter(a => ['Fondo de emergencia','Cuenta de alto rendimiento','Ahorro general','CDT','Viaje','Vivienda','Negocio','Retiro','Educación','Vehículo','Otro'].includes(a.tipo))
+    .reduce((s,a) => s + a.actual, 0);
+  const totalInvertido = ahorrosInversiones
+    .filter(a => ['ETF','Acciones','Criptomonedas'].includes(a.tipo))
+    .reduce((s,a) => s + a.actual, 0);
+  const patrimonioTotal = ahorrosInversiones.reduce((s,a) => s + a.actual, 0);
+  const gfPendiente = gastosFijos.filter(g => !g.pagado).reduce((s,g) => s + g.valor, 0);
+  return { totalAhorrado, totalInvertido, patrimonioTotal, gfPendiente };
+};
+
+/* ══════════════════════════════════════════════
+   ICONO POR TIPO DE AHORRO
+══════════════════════════════════════════════ */
+const iconoTipo = tipo => {
+  const mapa = {
+    'Fondo de emergencia':'🛡️','CDT':'🏦','Cuenta de alto rendimiento':'💵',
+    'ETF':'📊','Acciones':'📈','Criptomonedas':'₿','Vivienda':'🏠',
+    'Viaje':'✈️','Negocio':'💼','Retiro':'🌴','Educación':'🎓',
+    'Vehículo':'🚗','Ahorro general':'🐷','Otro':'📦'
+  };
+  return mapa[tipo] || '💰';
+};
+
+/* ══════════════════════════════════════════════
+   RENDER: BANNER CICLO (INTACTO)
+══════════════════════════════════════════════ */
+const renderCicloBanner = () => {
+  const hoy  = new Date();
+  const info = calcularSemanaFinanciera(hoy);
+  document.getElementById('cicloRange').textContent =
+    `${fechaLegible(info.inicioCiclo)} → ${fechaLegible(info.finCiclo)}`;
+  document.getElementById('cicloSemanaNum').textContent =
+    `Semana ${info.numeroSemana} de ${info.totalSemanas}`;
+  document.getElementById('cicloPeriodo').textContent =
+    `${fechaLegible(info.inicioSemana)} – ${fechaLegible(info.finSemana)}`;
+  const diasReinicio = diasParaProxReinicio(hoy);
+  document.getElementById('cicloProxReinicio').textContent =
+    diasReinicio===0 ? 'Hoy' : diasReinicio===1 ? '1 día' : `${diasReinicio} días`;
+  const diasPago = diasParaProxPago(hoy);
+  document.getElementById('cicloProxPago').textContent =
+    diasPago===0 ? '¡Hoy cobras! 🎉' : diasPago===1 ? '1 día' : `${diasPago} días`;
+};
+
+/* ══════════════════════════════════════════════
+   RENDER: PATRIMONIO MINI DASHBOARD
+══════════════════════════════════════════════ */
+const renderPatrimonio = () => {
+  const { totalAhorrado, totalInvertido: totalInvertidoLegacy } = calcPatrimonio();
+  const { totalActual: carteraActual } = calcCartera();
+  const deudasTotal = calcPasivosTotal();
+  const inversionTotal = totalInvertidoLegacy + carteraActual;
+  const { neto } = calcPatrimonioNeto();
+
+  const html = `
+    <div class="pat-card">
+      <div class="pat-card-icon">🐷</div>
+      <div class="pat-card-label">Ahorro</div>
+      <div class="pat-card-value accent">${formatCOP(totalAhorrado)}</div>
+    </div>
+    <div class="pat-card">
+      <div class="pat-card-icon">📈</div>
+      <div class="pat-card-label">Inversión</div>
+      <div class="pat-card-value salary">${formatCOP(inversionTotal)}</div>
+    </div>
+    <div class="pat-card">
+      <div class="pat-card-icon">💳</div>
+      <div class="pat-card-label">Deudas</div>
+      <div class="pat-card-value" style="color:var(--danger)">${formatCOP(deudasTotal)}</div>
+    </div>`;
+  const el = document.getElementById('patrimonioGrid');
+  if (el) el.innerHTML = html;
+
+  const netoEl = document.getElementById('inicioNetoValor');
+  if (netoEl) netoEl.textContent = formatCOP(neto);
+  const varEl = document.getElementById('inicioNetoVariacion');
+  if (varEl) {
+    const v = variacionNetoInfo();
+    varEl.textContent = v.texto;
+    varEl.className = `port-hero-sub ${v.clase}`;
+  }
+};
+
+/* ══════════════════════════════════════════════
+   RENDER: HERO DE AHORRO (solo total ahorrado)
+══════════════════════════════════════════════ */
+const renderAhorroHero = () => {
+  const hero = document.getElementById('ahorroHero');
+  if (!hero) return;
+  const { totalAhorrado } = calcPatrimonio();
+  const nFondos = ahorrosInversiones.length;
+  let sub;
+  if (!nFondos) {
+    sub = 'Aún no tienes fondos activos';
+  } else {
+    const top = [...ahorrosInversiones].sort((a,b)=>b.actual-a.actual)[0];
+    sub = `<b>${nFondos}</b> fondo${nFondos>1?'s':''} activo${nFondos>1?'s':''} · el mayor es <b>${top.nombre}</b>`;
+  }
+  hero.innerHTML = `
+    <div class="ahorro-hero-label">Total ahorrado</div>
+    <div class="ahorro-hero-value">${formatCOP(totalAhorrado)}</div>
+    <div class="ahorro-hero-sub">${sub}</div>`;
+};
+
+/* ══════════════════════════════════════════════
+   RENDER: RESUMEN SEMANAL (INTACTO)
+══════════════════════════════════════════════ */
+const renderSummary = () => {
+  const gastado = calcTotalGastado();
+  const saldo   = calcSaldo();
+  const presup  = semanaActual.presupuesto;
+  const pct     = presup > 0 ? Math.max(0, (saldo/presup)*100) : 0;
+
+  document.getElementById('presupTotal').textContent     = formatCOP(presup);
+  document.getElementById('totalGastado').textContent    = formatCOP(gastado);
+  document.getElementById('saldoDisponible').textContent = (saldo<0?'-':'')+formatCOP(saldo);
+  document.getElementById('saldoDisponible').style.color = saldo<0 ? 'var(--danger)' : 'var(--text)';
+
+  // Subtítulo con detalle del carry-over
+  const subEl = document.getElementById('presupSub');
+  if (semanaActual.sobraAnterior != null && semanaActual.sobraAnterior !== 0) {
+    const base = formatCOP(config.presupuestoDefault);
+    const carry = semanaActual.sobraAnterior;
+    const signo = carry > 0 ? '+' : '−';
+    const color = carry > 0 ? '#cda149' : '#cc5f56';
+    subEl.innerHTML = `Base ${base} <span style="color:${color}">${signo}${formatCOP(Math.abs(carry))} sem. ant.</span>`;
+  } else {
+    subEl.textContent = 'Esta semana';
+  }
+
+  if (semanaActual.inicioSemana && semanaActual.finSemana) {
+    const carryLabel = semanaActual.sobraAnterior != null
+      ? ` · ${semanaActual.sobraAnterior >= 0 ? '↑' : '↓'} ${semanaActual.sobraAnterior >= 0 ? 'Sobrante' : 'Excedente'} sem. ant.`
+      : '';
+    document.getElementById('weekLabel').textContent =
+      `Semana ${semanaActual.numeroSemana||1} · ${fechaLegible(semanaActual.inicioSemana)} – ${fechaLegible(semanaActual.finSemana)}${carryLabel}`;
+  }
+
+  const bar   = document.getElementById('progressBar');
+  const label = document.getElementById('progressLabel');
+  const pctEl = document.getElementById('progressPct');
+  bar.style.width      = `${Math.min(100,pct)}%`;
+  bar.style.background = pct>50 ? 'var(--success)' : pct>20 ? 'var(--warn)' : 'var(--danger)';
+  label.textContent    = saldo<0 ? 'Presupuesto superado' : `${formatCOP(saldo)} disponibles`;
+  pctEl.textContent    = `${Math.round(pct)}%`;
+
+  // GF pendientes para insight
+  const gfPend = gastosFijos.filter(g=>!g.pagado).length;
+  const { mayor } = calcCatMasFreqYMayor();
+  document.getElementById('insightHoy').textContent       = formatCOP(calcGastosHoy());
+  document.getElementById('insightNum').textContent       = semanaActual.gastos.length;
+  document.getElementById('insightGFPend').textContent    = gfPend > 0 ? `${gfPend} pagos` : '✓ Al día';
+  document.getElementById('insightMayorGasto').textContent= mayor;
+};
+
+/* ══════════════════════════════════════════════
+   RENDER: CHART CATEGORÍAS (CANVAS, SIN LIBS)
+══════════════════════════════════════════════ */
+const renderChartCategorias = () => {
+  const canvas = document.getElementById('chartCategorias');
+  if (!canvas) return;
+  const ctx = canvas.getContext('2d');
+  const W = canvas.offsetWidth || 400;
+  const H = 100;
+  canvas.width = W; canvas.height = H;
+
+  // Agrupar por categoría
+  const totals = {};
+  semanaActual.gastos.forEach(g => {
+    totals[g.categoria] = (totals[g.categoria]||0) + g.cantidad;
+  });
+  const entries = Object.entries(totals).sort((a,b)=>b[1]-a[1]).slice(0,6);
+
+  ctx.clearRect(0,0,W,H);
+
+  if (!entries.length) {
+    ctx.fillStyle = 'rgba(255,255,255,0.15)';
+    ctx.font = '12px DM Sans, sans-serif';
+    ctx.textAlign = 'center';
+    ctx.fillText('Sin gastos registrados esta semana', W/2, H/2);
+    return;
+  }
+
+  const maxVal  = Math.max(...entries.map(e=>e[1]));
+  const barW    = Math.floor((W - 20) / entries.length) - 4;
+  const colors  = ['#cda149','#5f6d92','#d99a4e','#cc5f56','#e8c468','#7c8db3'];
+  const maxH    = H - 30;
+
+  entries.forEach(([cat, val], i) => {
+    const x   = 10 + i * (barW + 4);
+    const barH= Math.max(4, (val/maxVal)*maxH);
+    const y   = maxH - barH + 5;
+    // Barra
+    ctx.fillStyle = colors[i % colors.length] + '55';
+    ctx.beginPath();
+    ctx.roundRect(x, y, barW, barH, 4);
+    ctx.fill();
+    ctx.fillStyle = colors[i % colors.length];
+    ctx.beginPath();
+    ctx.roundRect(x, y, barW, Math.min(barH, 4), 4);
+    ctx.fill();
+    // Etiqueta
+    ctx.fillStyle = 'rgba(255,255,255,0.4)';
+    ctx.font = `9px DM Sans, sans-serif`;
+    ctx.textAlign = 'center';
+    const emoji = getEmojiCat(cat);
+    ctx.fillText(emoji, x+barW/2, H-2);
+  });
+};
+
+/* ══════════════════════════════════════════════
+   RENDER: LISTA GASTOS (INTACTA)
+══════════════════════════════════════════════ */
+const renderGastos = () => {
+  const contenedor = document.getElementById('gastosLista');
+  const gastos = [...semanaActual.gastos].sort((a,b)=>
+    new Date(b.fecha+'T12:00') - new Date(a.fecha+'T12:00')
+  );
+  if (!gastos.length) {
+    contenedor.innerHTML = `<div class="empty-state"><div class="icon">💸</div><p>Sin gastos registrados.<br>¡Empieza registrando tu primer gasto!</p></div>`;
+    return;
+  }
+  contenedor.innerHTML = gastos.map(g => `
+    <div class="gasto-item" onclick="abrirModal('${g.id}')">
+      <div class="cat-icon">${getEmojiCat(g.categoria)}</div>
+      <div class="gasto-info">
+        <div class="gasto-cat">${g.categoria}</div>
+        <div class="gasto-nota">${g.nota||'Sin nota'}</div>
+      </div>
+      <div class="gasto-right">
+        <div class="gasto-amount">−${formatCOP(g.cantidad)}</div>
+        <div class="gasto-fecha">${fechaLegible(g.fecha)}</div>
+      </div>
+    </div>`).join('');
+};
+
+/* ══════════════════════════════════════════════
+   RENDER: HISTORIAL (INTACTO)
+══════════════════════════════════════════════ */
+const calcularFinCicloDesde = inicioStr => {
+  const inicio = parseFecha(inicioStr);
+  const diaCobro = config.diaCobro || 22;
+  let mes = inicio.getMonth()+1, año = inicio.getFullYear();
+  if (mes > 11) { mes=0; año++; }
+  const proxCobro = new Date(año, mes, diaCobro);
+  const fin = new Date(proxCobro);
+  fin.setDate(fin.getDate()-1);
+  return fechaStr(fin);
+};
+
+const renderHistorial = () => {
+  const contenedor = document.getElementById('historialLista');
+  if (!historial.length) {
+    contenedor.innerHTML = `<div class="empty-state"><div class="icon">📅</div><p>Sin historial aún.<br>Las semanas pasadas aparecerán aquí.</p></div>`;
+    return;
+  }
+  let html = '', cicloActual = null;
+  historial.forEach((sem, idx) => {
+    const inicioCicloSem = sem.inicioCiclo || sem.inicioSemana;
+    if (inicioCicloSem !== cicloActual) {
+      cicloActual = inicioCicloSem;
+      const finCicloStr = calcularFinCicloDesde(inicioCicloSem);
+      html += `<div class="hist-ciclo-divider">💰 Ciclo: ${fechaLegible(inicioCicloSem)} → ${fechaLegible(finCicloStr)}</div>`;
+    }
+    const totalSem = sem.gastos.reduce((s,g)=>s+g.cantidad,0);
+    const numGastos = sem.gastos.length;
+    const sobrante = sem.presupuesto - totalSem;
+    const numSem = sem.numeroSemana || '?';
+    const label = `Sem. ${numSem} · ${fechaLegible(sem.inicioSemana)} – ${fechaLegible(sem.finSemana)}`;
+    // Mostrar si hubo carry-over recibido desde semana anterior
+    const carryRecibido = sem.sobraAnterior != null && sem.sobraAnterior !== 0
+      ? `<span style="font-size:10px;color:${sem.sobraAnterior>0?'var(--accent)':'var(--danger)'}"> · ${sem.sobraAnterior>0?'+':''}${formatCOP(sem.sobraAnterior)} trasladado</span>`
+      : '';
+    const gastosHTML = sem.gastos.length
+      ? [...sem.gastos].sort((a,b)=>new Date(b.fecha+'T12:00')-new Date(a.fecha+'T12:00'))
+          .map(g=>`<div class="hist-gasto-row">
+            <div><span class="hist-gasto-cat">${getEmojiCat(g.categoria)} ${g.categoria}</span>${g.nota?`<div style="font-size:10px;color:var(--muted)">${g.nota}</div>`:''}</div>
+            <span class="hist-gasto-amount">−${formatCOP(g.cantidad)}</span></div>`).join('')
+      : `<div style="color:var(--muted);font-size:12px;padding:8px 0">Sin gastos esta semana.</div>`;
+    html += `
+      <div class="historial-item" id="hist-${idx}">
+        <div class="historial-header" onclick="toggleHistorial(${idx})">
+          <div>
+            <div class="hist-semana">${label}</div>
+            <div class="hist-meta">${numGastos} gastos · ${sobrante>=0?'sobrante':'excedido'} ${sobrante>=0?'+':''}${formatCOP(sobrante)}${carryRecibido}</div>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px">
+            <span class="hist-total">−${formatCOP(totalSem)}</span>
+            <span class="hist-chevron">▼</span>
+          </div>
+        </div>
+        <div class="historial-body"><div class="hist-gastos">${gastosHTML}</div></div>
+      </div>`;
+  });
+  contenedor.innerHTML = html;
+};
+
+/* ══════════════════════════════════════════════
+   MÓDULO: CARTERA DE INVERSIONES (NUEVO)
+══════════════════════════════════════════════ */
+const iconoCategoriaInv = cat => {
+  const mapa = {
+    'ETF':'📊','Acciones':'📈','Fondo':'🗂️','CDT':'🏦','Bonos':'📜',
+    'Criptomonedas':'₿','Efectivo invertido':'💵','Otro':'📦'
+  };
+  return mapa[cat] || '📦';
+};
+
+// Cálculos de una posición individual
+const calcInversion = inv => {
+  const valorInvertido = (inv.cantidad * inv.precioProm) + (inv.comision || 0);
+  const valorActual    = inv.cantidad * inv.precioActual;
+  const gpAbs           = valorActual - valorInvertido;
+  const gpPct           = valorInvertido > 0 ? (gpAbs / valorInvertido) * 100 : 0;
+  return { valorInvertido, valorActual, gpAbs, gpPct };
+};
+
+// Agregados de toda la cartera
+const calcCartera = () => {
+  let totalInvertido = 0, totalActual = 0;
+  const porCategoria = {}, porMoneda = {}, porPlataforma = {};
+  const posiciones = inversiones.map(inv => {
+    const c = calcInversion(inv);
+    totalInvertido += c.valorInvertido;
+    totalActual    += c.valorActual;
+    porCategoria[inv.categoria]  = (porCategoria[inv.categoria]||0)  + c.valorActual;
+    porMoneda[inv.moneda]        = (porMoneda[inv.moneda]||0)        + c.valorActual;
+    const plat = inv.plataforma || 'Sin especificar';
+    porPlataforma[plat]          = (porPlataforma[plat]||0)          + c.valorActual;
+    return { ...inv, ...c };
+  });
+  const gpTotalAbs = totalActual - totalInvertido;
+  const gpTotalPct = totalInvertido > 0 ? (gpTotalAbs / totalInvertido) * 100 : 0;
+  return { posiciones, totalInvertido, totalActual, gpTotalAbs, gpTotalPct, porCategoria, porMoneda, porPlataforma };
+};
+
+/* ══════════════════════════════════════════════
+   RENDER: LISTA DE INVERSIONES
+══════════════════════════════════════════════ */
+const renderInversiones = () => {
+  const contenedor = document.getElementById('inversionesLista');
+  if (!contenedor) return;
+  if (!inversiones.length) {
+    contenedor.innerHTML = `<div class="empty-state"><div class="icon">📊</div><p>Aún no registras inversiones.<br>Toca "+ Registrar inversión" para añadir tu primera posición.</p></div>`;
+    return;
+  }
+  contenedor.innerHTML = inversiones.map(inv => {
+    const { valorInvertido, valorActual, gpAbs, gpPct } = calcInversion(inv);
+    const pos = gpAbs >= 0;
+    return `
+    <div class="inv-item" onclick="abrirModalInversion('${inv.id}')">
+      <div class="inv-item-top">
+        <div class="inv-item-left">
+          <div class="inv-cat-icon">${iconoCategoriaInv(inv.categoria)}</div>
+          <div>
+            <div class="inv-nombre">${inv.nombre}</div>
+            <div class="inv-meta">${inv.ticker ? inv.ticker+' · ' : ''}${inv.categoria} · ${inv.plataforma||'—'}</div>
+          </div>
+        </div>
+        <div class="inv-rent">
+          <div class="inv-rent-pct ${pos?'pos':'neg'}">${pos?'+':''}${gpPct.toFixed(1)}%</div>
+          <div class="inv-rent-abs">${pos?'+':'−'}${formatCOP(Math.abs(gpAbs))}</div>
+        </div>
+      </div>
+      <div class="inv-item-grid">
+        <div><div class="inv-stat-label">Valor invertido</div><div class="inv-stat-value">${formatCOP(valorInvertido)}</div></div>
+        <div><div class="inv-stat-label">Valor actual</div><div class="inv-stat-value">${formatCOP(valorActual)}</div></div>
+        <div><div class="inv-stat-label">Cantidad</div><div class="inv-stat-value">${inv.cantidad} ${inv.moneda}</div></div>
+        <div><div class="inv-stat-label">Precio actual</div><div class="inv-stat-value">${formatCOP(inv.precioActual)}</div></div>
+      </div>
+      <div class="inv-footer">
+        <button class="ahorro-action-btn edit-btn" onclick="event.stopPropagation(); abrirModalPrecioInv('${inv.id}')">💲 Actualizar precio</button>
+      </div>
+    </div>`;
+  }).join('');
+};
+
+/* ══════════════════════════════════════════════
+   RENDER: PORTAFOLIO (dashboard)
+══════════════════════════════════════════════ */
+const COLOR_AHORRO = '#3dd9b3';
+const PALETA_CATEGORIA = ['#cda149','#5f6d92','#d99a4e','#cc5f56','#e8c468','#7c8db3','#9a7a3f','#4a5570'];
+
+const drawDonutCategoria = porCategoria => {
+  const canvas = document.getElementById('chartDonutCategoria');
+  if (!canvas) return;
+  const ctx = canvas.getContext('2d');
+  const W = canvas.width, H = canvas.height;
+  ctx.clearRect(0,0,W,H);
+  const entradas = Object.entries(porCategoria).filter(([,v]) => v > 0);
+  const total = entradas.reduce((s,[,v]) => s+v, 0);
+  if (!total) {
+    ctx.fillStyle = 'rgba(255,255,255,0.2)'; ctx.font = '11px DM Sans, sans-serif'; ctx.textAlign = 'center';
+    ctx.fillText('Sin datos aún', W/2, H/2);
+    return;
+  }
+  const cx = W/2, cy = H/2, rOut = Math.min(W,H)/2 - 4, rIn = rOut * 0.6;
+  let start = -Math.PI/2, colorIdx = 0;
+  entradas.forEach(([nombre,v]) => {
+    const slice = (v/total) * Math.PI * 2;
+    ctx.beginPath();
+    ctx.moveTo(cx,cy);
+    ctx.arc(cx, cy, rOut, start, start+slice);
+    ctx.closePath();
+    ctx.fillStyle = nombre === 'Ahorro' ? COLOR_AHORRO : PALETA_CATEGORIA[colorIdx % PALETA_CATEGORIA.length];
+    if (nombre !== 'Ahorro') colorIdx++;
+    ctx.fill();
+    start += slice;
+  });
+  ctx.globalCompositeOperation = 'destination-out';
+  ctx.beginPath(); ctx.arc(cx, cy, rIn, 0, Math.PI*2); ctx.fill();
+  ctx.globalCompositeOperation = 'source-over';
+};
+
+const renderDistribucion = (contenedorId, distribucion, total) => {
+  const el = document.getElementById(contenedorId);
+  if (!el) return;
+  const entradas = Object.entries(distribucion).filter(([,v]) => v > 0).sort((a,b) => b[1]-a[1]);
+  if (!entradas.length) { el.innerHTML = `<div style="font-size:11px;color:var(--muted)">Sin datos aún</div>`; return; }
+  let colorIdx = 0;
+  el.innerHTML = entradas.map(([nombre,valor]) => {
+    const pct = total > 0 ? (valor/total)*100 : 0;
+    const color = nombre === 'Ahorro' ? COLOR_AHORRO : PALETA_CATEGORIA[colorIdx % PALETA_CATEGORIA.length];
+    if (nombre !== 'Ahorro') colorIdx++;
+    return `
+    <div class="port-dist-row">
+      <div class="port-dist-dot" style="background:${color}"></div>
+      <div class="port-dist-name">${nombre}${nombre==='Ahorro' ? ' 🐷' : ''}</div>
+      <div class="port-dist-pct">${pct.toFixed(1)}%</div>
+    </div>`;
+  }).join('');
+};
+
+const renderPortafolio = () => {
+  const { posiciones, totalInvertido, totalActual, gpTotalAbs, gpTotalPct, porCategoria, porMoneda, porPlataforma } = calcCartera();
+  const pos = gpTotalAbs >= 0;
+
+  document.getElementById('portValorTotal').textContent = formatCOP(totalActual);
+  const rentEl = document.getElementById('portRentTotal');
+  rentEl.textContent = totalInvertido > 0
+    ? `${pos?'+':''}${formatCOP(gpTotalAbs)} (${pos?'+':''}${gpTotalPct.toFixed(1)}%)`
+    : 'Sin posiciones registradas';
+  rentEl.className = `port-hero-sub ${pos?'pos':'neg'}`;
+  document.getElementById('portInvertido').textContent = formatCOP(totalInvertido);
+  const ganEl = document.getElementById('portGanancia');
+  ganEl.textContent = `${pos?'+':'−'}${formatCOP(Math.abs(gpTotalAbs))}`;
+  ganEl.style.color = pos ? 'var(--accent)' : 'var(--danger)';
+
+  renderAhorroInstrumentos();
+
+  // La distribución "por tipo de activo" incluye también el ahorro, diferenciado del resto
+  const ahorroTotal = calcPatrimonio().totalAhorrado;
+  const porCategoriaConAhorro = { ...porCategoria };
+  if (ahorroTotal > 0) porCategoriaConAhorro['Ahorro'] = ahorroTotal;
+  const totalConAhorro = totalActual + ahorroTotal;
+
+  drawDonutCategoria(porCategoriaConAhorro);
+  renderDistribucion('portDistCategoria',  porCategoriaConAhorro, totalConAhorro);
+  renderDistribucion('portDistMoneda',     porMoneda,     totalActual);
+  renderDistribucion('portDistPlataforma', porPlataforma, totalActual);
+
+  const topEl = document.getElementById('portTopPosiciones');
+  if (!posiciones.length) {
+    topEl.innerHTML = `<div style="font-size:11px;color:var(--muted)">Registra al menos una inversión para ver esta comparación.</div>`;
+  } else {
+    const ordenadas = [...posiciones].sort((a,b) => b.gpPct - a.gpPct);
+    const mejor = ordenadas[0], peor = ordenadas[ordenadas.length-1];
+    const fila = (label, p) => `
+      <div class="port-top-item">
+        <div><div class="port-top-name">${label}: ${p.nombre}</div><div class="port-top-ticker">${p.ticker||p.categoria}</div></div>
+        <div style="color:${p.gpPct>=0?'var(--accent)':'var(--danger)'};font-weight:800;font-family:var(--mono)">${p.gpPct>=0?'+':''}${p.gpPct.toFixed(1)}%</div>
+      </div>`;
+    topEl.innerHTML = fila('📈 Mejor', mejor) + (ordenadas.length>1 ? fila('📉 Peor', peor) : '');
+  }
+};
+
+// Muestra cada fondo de ahorro y en qué instrumento está guardado
+const renderAhorroInstrumentos = () => {
+  const el = document.getElementById('portAhorroInstrumentos');
+  if (!el) return;
+  if (!ahorrosInversiones.length) {
+    el.innerHTML = `<div style="font-size:11px;color:var(--muted)">Aún no tienes fondos de ahorro creados.</div>`;
+    return;
+  }
+  el.innerHTML = ahorrosInversiones.map(a => `
+    <div class="port-top-item">
+      <div><div class="port-top-name">${iconoTipo(a.tipo)} ${a.nombre}</div><div class="port-top-ticker">Instrumento: ${a.tipo}</div></div>
+      <div style="color:var(--text);font-weight:800;font-family:var(--mono)">${formatCOP(a.actual)}</div>
+    </div>`).join('');
+};
+
+/* ══════════════════════════════════════════════
+   SUBTABS: Ahorro / Inversiones / Portafolio
+══════════════════════════════════════════════ */
+const irSubtab = nombre => {
+  subtabActual = nombre;
+  ['ahorro','inversiones','portafolio'].forEach(id => {
+    document.getElementById(`subtab-${id}`)?.classList.toggle('active', id===nombre);
+    document.getElementById(`sub-${id}`)?.classList.toggle('active', id===nombre);
+  });
+  if (nombre === 'inversiones') renderInversiones();
+  if (nombre === 'portafolio')  renderPortafolio();
+};
+
+/* ══════════════════════════════════════════════
+   MODAL: Crear/Editar inversión
+══════════════════════════════════════════════ */
+const abrirModalInversion = id => {
+  invEditandoId = id || null;
+  if (id) {
+    const inv = inversiones.find(i => i.id === id);
+    if (!inv) return;
+    document.getElementById('modalInversionTitulo').textContent = 'Editar inversión';
+    document.getElementById('invNombre').value      = inv.nombre;
+    document.getElementById('invTicker').value       = inv.ticker || '';
+    document.getElementById('invCategoria').value    = inv.categoria;
+    document.getElementById('invPlataforma').value   = inv.plataforma || '';
+    document.getElementById('invMoneda').value       = inv.moneda;
+    document.getElementById('invCantidad').value     = inv.cantidad;
+    document.getElementById('invComision').value     = inv.comision || 0;
+    document.getElementById('invPrecioProm').value   = inv.precioProm;
+    document.getElementById('invPrecioActual').value = inv.precioActual;
+    document.getElementById('invFecha').value        = inv.fechaCompra || '';
+    document.getElementById('invObs').value          = inv.observaciones || '';
+    document.getElementById('btnElimInversion').style.display = 'block';
+  } else {
+    document.getElementById('modalInversionTitulo').textContent = 'Nueva inversión';
+    ['invNombre','invTicker','invPlataforma','invComision','invObs'].forEach(id2 => document.getElementById(id2).value = '');
+    document.getElementById('invCategoria').value    = 'ETF';
+    document.getElementById('invMoneda').value       = 'COP';
+    document.getElementById('invCantidad').value     = '';
+    document.getElementById('invPrecioProm').value   = '';
+    document.getElementById('invPrecioActual').value = '';
+    document.getElementById('invFecha').value        = fechaStr(new Date());
+    document.getElementById('btnElimInversion').style.display = 'none';
+  }
+  document.getElementById('modalInversion').classList.add('open');
+};
+
+const cerrarModalInversion = () => document.getElementById('modalInversion').classList.remove('open');
+
+const guardarInversion = () => {
+  const nombre      = document.getElementById('invNombre').value.trim();
+  const ticker      = document.getElementById('invTicker').value.trim();
+  const categoria   = document.getElementById('invCategoria').value;
+  const plataforma  = document.getElementById('invPlataforma').value.trim();
+  const moneda      = document.getElementById('invMoneda').value;
+  const cantidad    = parseFloat(document.getElementById('invCantidad').value);
+  const comision    = parseFloat(document.getElementById('invComision').value) || 0;
+  const precioProm  = parseFloat(document.getElementById('invPrecioProm').value);
+  const precioActual= parseFloat(document.getElementById('invPrecioActual').value);
+  const fechaCompra = document.getElementById('invFecha').value;
+  const observaciones = document.getElementById('invObs').value.trim();
+
+  if (!nombre) { mostrarToast('Ingresa un nombre','danger'); return; }
+  if (!cantidad || cantidad <= 0) { mostrarToast('Cantidad inválida','danger'); return; }
+  if (!precioProm || precioProm <= 0) { mostrarToast('Precio promedio inválido','danger'); return; }
+  if (!precioActual || precioActual <= 0) { mostrarToast('Precio actual inválido','danger'); return; }
+
+  if (invEditandoId) {
+    const idx = inversiones.findIndex(i => i.id === invEditandoId);
+    if (idx !== -1) {
+      const historialPrecios = inversiones[idx].historialPrecios || [];
+      inversiones[idx] = { ...inversiones[idx], nombre, ticker, categoria, plataforma, moneda, cantidad, comision, precioProm, precioActual, fechaCompra, observaciones, historialPrecios };
+    }
+  } else {
+    inversiones.push({
+      id: genId(), nombre, ticker, categoria, plataforma, moneda, cantidad, comision,
+      precioProm, precioActual, fechaCompra, observaciones,
+      historialPrecios: [{ fecha: fechaStr(new Date()), precio: precioActual }]
+    });
+  }
+  guardarInversiones();
+  cerrarModalInversion();
+  mostrarToast(invEditandoId ? 'Inversión actualizada ✓' : 'Inversión registrada ✓', 'success');
+  renderInversiones();
+  if (subtabActual === 'portafolio') renderPortafolio();
+  renderPatrimonio();
+};
+
+const eliminarInversion = () => {
+  if (!invEditandoId) return;
+  if (!confirm('¿Eliminar esta inversión de tu cartera?')) return;
+  inversiones = inversiones.filter(i => i.id !== invEditandoId);
+  guardarInversiones();
+  cerrarModalInversion();
+  mostrarToast('Inversión eliminada', 'warn');
+  renderInversiones();
+  if (subtabActual === 'portafolio') renderPortafolio();
+  renderPatrimonio();
+};
+
+document.getElementById('modalInversion').addEventListener('click', e => {
+  if (e.target === document.getElementById('modalInversion')) cerrarModalInversion();
+});
+
+/* ══════════════════════════════════════════════
+   MODAL: Actualizar precio actual de una posición
+══════════════════════════════════════════════ */
+const abrirModalPrecioInv = id => {
+  precioInvEditandoId = id;
+  const inv = inversiones.find(i => i.id === id);
+  if (!inv) return;
+  document.getElementById('nuevoPrecioActual').value = inv.precioActual;
+  document.getElementById('modalPrecioInv').classList.add('open');
+};
+
+const cerrarModalPrecioInv = () => document.getElementById('modalPrecioInv').classList.remove('open');
+
+const confirmarActualizarPrecio = () => {
+  const nuevo = parseFloat(document.getElementById('nuevoPrecioActual').value);
+  if (!nuevo || nuevo <= 0) { mostrarToast('Precio inválido','danger'); return; }
+  const idx = inversiones.findIndex(i => i.id === precioInvEditandoId);
+  if (idx === -1) return;
+  inversiones[idx].precioActual = nuevo;
+  if (!inversiones[idx].historialPrecios) inversiones[idx].historialPrecios = [];
+  inversiones[idx].historialPrecios.push({ fecha: fechaStr(new Date()), precio: nuevo });
+  guardarInversiones();
+  cerrarModalPrecioInv();
+  mostrarToast('Precio actualizado ✓','success');
+  renderInversiones();
+  if (subtabActual === 'portafolio') renderPortafolio();
+  renderPatrimonio();
+};
+
+document.getElementById('modalPrecioInv').addEventListener('click', e => {
+  if (e.target === document.getElementById('modalPrecioInv')) cerrarModalPrecioInv();
+});
+
+/* ══════════════════════════════════════════════
+   MÓDULO: PATRIMONIO NETO (NUEVO)
+══════════════════════════════════════════════ */
+const iconoPasivo = tipo => {
+  const mapa = {
+    'Tarjeta de crédito':'💳','Préstamo personal':'🧾','Préstamo vehicular':'🚗',
+    'Hipoteca':'🏠','Préstamo estudiantil':'🎓','Otro':'📄'
+  };
+  return mapa[tipo] || '📄';
+};
+
+const calcPasivosTotal = () => pasivos.reduce((s,p) => s + p.saldoActual, 0);
+
+// Activos totales = fondos de ahorro/metas (incluye tipos legacy de inversión) + cartera de inversiones nueva
+const calcActivosTotal = () => {
+  const { patrimonioTotal } = calcPatrimonio();
+  const { totalActual } = calcCartera();
+  return patrimonioTotal + totalActual;
+};
+
+const calcPatrimonioNeto = () => {
+  const activos = calcActivosTotal();
+  const pasivosTotal = calcPasivosTotal();
+  return { activos, pasivos: pasivosTotal, neto: activos - pasivosTotal };
+};
+
+const mesActualKey = () => {
+  const d = new Date();
+  return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}`;
+};
+const mesLegible = key => {
+  const [y,m] = key.split('-');
+  const nombres = ['Ene','Feb','Mar','Abr','May','Jun','Jul','Ago','Sep','Oct','Nov','Dic'];
+  return `${nombres[parseInt(m)-1]} ${y}`;
+};
+
+/* ══════════════════════════════════════════════
+   RENDER: LISTA DE PASIVOS
+══════════════════════════════════════════════ */
+const renderPasivos = () => {
+  const contenedor = document.getElementById('pasivosLista');
+  if (!contenedor) return;
+  if (!pasivos.length) {
+    contenedor.innerHTML = `<div class="empty-state"><div class="icon">🧾</div><p>Sin pasivos registrados.<br>Cuando tengas una deuda (tarjeta, préstamo, etc.) regístrala aquí para calcular tu patrimonio neto real.</p></div>`;
+    return;
+  }
+  contenedor.innerHTML = pasivos.map(p => `
+    <div class="inv-item" onclick="abrirModalPasivo('${p.id}')">
+      <div class="inv-item-top">
+        <div class="inv-item-left">
+          <div class="inv-cat-icon">${iconoPasivo(p.tipo)}</div>
+          <div>
+            <div class="inv-nombre">${p.nombre}</div>
+            <div class="inv-meta">${p.tipo}${p.tasaInteres ? ' · '+p.tasaInteres+'% anual' : ''}</div>
+          </div>
+        </div>
+        <div class="inv-rent">
+          <div class="inv-rent-pct neg">${formatCOP(p.saldoActual)}</div>
+          <div class="inv-rent-abs">Saldo actual</div>
+        </div>
+      </div>
+      ${p.cuotaMensual ? `
+      <div class="inv-item-grid">
+        <div><div class="inv-stat-label">Cuota mensual</div><div class="inv-stat-value">${formatCOP(p.cuotaMensual)}</div></div>
+        <div><div class="inv-stat-label">Observaciones</div><div class="inv-stat-value" style="font-size:11px;font-weight:500">${p.observaciones||'—'}</div></div>
+      </div>` : ''}
+    </div>`).join('');
+};
+
+/* ══════════════════════════════════════════════
+   MODAL: Crear/Editar pasivo
+══════════════════════════════════════════════ */
+const abrirModalPasivo = id => {
+  pasivoEditandoId = id || null;
+  if (id) {
+    const p = pasivos.find(x => x.id === id);
+    if (!p) return;
+    document.getElementById('modalPasivoTitulo').textContent = 'Editar pasivo';
+    document.getElementById('pasivoNombre').value = p.nombre;
+    document.getElementById('pasivoTipo').value    = p.tipo;
+    document.getElementById('pasivoSaldo').value   = p.saldoActual;
+    document.getElementById('pasivoTasa').value    = p.tasaInteres || '';
+    document.getElementById('pasivoCuota').value   = p.cuotaMensual || '';
+    document.getElementById('pasivoObs').value     = p.observaciones || '';
+    document.getElementById('btnElimPasivo').style.display = 'block';
+  } else {
+    document.getElementById('modalPasivoTitulo').textContent = 'Nuevo pasivo';
+    document.getElementById('pasivoNombre').value = '';
+    document.getElementById('pasivoTipo').value    = 'Tarjeta de crédito';
+    document.getElementById('pasivoSaldo').value   = '';
+    document.getElementById('pasivoTasa').value    = '';
+    document.getElementById('pasivoCuota').value   = '';
+    document.getElementById('pasivoObs').value     = '';
+    document.getElementById('btnElimPasivo').style.display = 'none';
+  }
+  document.getElementById('modalPasivo').classList.add('open');
+};
+
+const cerrarModalPasivo = () => document.getElementById('modalPasivo').classList.remove('open');
+
+const guardarPasivo = () => {
+  const nombre       = document.getElementById('pasivoNombre').value.trim();
+  const tipo         = document.getElementById('pasivoTipo').value;
+  const saldoActual  = parseFloat(document.getElementById('pasivoSaldo').value);
+  const tasaInteres  = parseFloat(document.getElementById('pasivoTasa').value) || null;
+  const cuotaMensual = parseFloat(document.getElementById('pasivoCuota').value) || null;
+  const observaciones= document.getElementById('pasivoObs').value.trim();
+
+  if (!nombre) { mostrarToast('Ingresa un nombre','danger'); return; }
+  if (isNaN(saldoActual) || saldoActual < 0) { mostrarToast('Saldo inválido','danger'); return; }
+
+  if (pasivoEditandoId) {
+    const idx = pasivos.findIndex(p => p.id === pasivoEditandoId);
+    if (idx !== -1) pasivos[idx] = { ...pasivos[idx], nombre, tipo, saldoActual, tasaInteres, cuotaMensual, observaciones };
+  } else {
+    pasivos.push({ id: genId(), nombre, tipo, saldoActual, tasaInteres, cuotaMensual, observaciones });
+  }
+  guardarPasivos();
+  cerrarModalPasivo();
+  mostrarToast(pasivoEditandoId ? 'Pasivo actualizado ✓' : 'Pasivo registrado ✓', 'success');
+  renderPasivos();
+  renderEvolucionPatrimonio();
+  renderPatrimonio();
+};
+
+const eliminarPasivo = () => {
+  if (!pasivoEditandoId) return;
+  if (!confirm('¿Eliminar este pasivo?')) return;
+  pasivos = pasivos.filter(p => p.id !== pasivoEditandoId);
+  guardarPasivos();
+  cerrarModalPasivo();
+  mostrarToast('Pasivo eliminado', 'warn');
+  renderPasivos();
+  renderEvolucionPatrimonio();
+  renderPatrimonio();
+};
+
+document.getElementById('modalPasivo').addEventListener('click', e => {
+  if (e.target === document.getElementById('modalPasivo')) cerrarModalPasivo();
+});
+
+/* ══════════════════════════════════════════════
+   EVOLUCIÓN MENSUAL DEL PATRIMONIO NETO
+══════════════════════════════════════════════ */
+const guardarSnapshotNeto = () => {
+  const { activos, pasivos: pas, neto } = calcPatrimonioNeto();
+  const mes = mesActualKey();
+  const idx = historialPatrimonio.findIndex(h => h.mes === mes);
+  if (idx !== -1) historialPatrimonio[idx] = { mes, activos, pasivos: pas, neto };
+  else historialPatrimonio.push({ mes, activos, pasivos: pas, neto });
+  historialPatrimonio.sort((a,b) => a.mes.localeCompare(b.mes));
+  guardarHistorialPatrimonio();
+  mostrarToast(`✓ Patrimonio de ${mesLegible(mes)} registrado`, 'success');
+  renderEvolucionPatrimonio();
+  renderPatrimonio();
+};
+
+const drawEvolucionNeto = () => {
+  const canvas = document.getElementById('chartEvolucionNeto');
+  if (!canvas) return;
+  const ctx = ctxFit(canvas);
+  const W = canvas.width, H = canvas.height;
+  ctx.clearRect(0,0,W,H);
+  if (historialPatrimonio.length < 1) {
+    ctx.fillStyle = 'rgba(255,255,255,0.15)'; ctx.font = '12px DM Sans, sans-serif'; ctx.textAlign = 'center';
+    ctx.fillText('Registra tu primer mes para ver la evolución', W/2, H/2);
+    return;
+  }
+  const datos = historialPatrimonio.slice(-12); // últimos 12 meses
+  const max = Math.max(...datos.map(d => d.neto), 1);
+  const min = Math.min(...datos.map(d => d.neto), 0);
+  const rango = (max - min) || 1;
+  const padL = 8, padR = 8, padT = 10, padB = 20;
+  const graphW = W - padL - padR, graphH = H - padT - padB;
+  const barW = graphW / datos.length * 0.55;
+  const step = graphW / datos.length;
+
+  datos.forEach((d,i) => {
+    const x = padL + step*i + (step-barW)/2;
+    const hBar = Math.max(2, ((d.neto - Math.min(min,0)) / rango) * graphH);
+    const y = padT + graphH - hBar;
+    ctx.fillStyle = d.neto >= 0 ? '#cda149' : '#cc5f56';
+    ctx.beginPath(); ctx.roundRect(x, y, barW, hBar, 3); ctx.fill();
+    ctx.fillStyle = 'rgba(255,255,255,0.35)'; ctx.font = '8px DM Sans, sans-serif'; ctx.textAlign = 'center';
+    ctx.fillText(mesLegible(d.mes).split(' ')[0], x+barW/2, H-4);
+  });
+};
+
+// Ajusta el canvas al ancho real disponible (mismo patrón usado en el resto de la app)
+const ctxFit = canvas => {
+  const W = canvas.offsetWidth || 300;
+  const H = 120;
+  canvas.width = W; canvas.height = H;
+  return canvas.getContext('2d');
+};
+
+// Texto de variación del patrimonio neto vs el mes anterior registrado (compartido entre Inicio y Deudas)
+const variacionNetoInfo = () => {
+  if (historialPatrimonio.length < 2) {
+    return { texto: 'Registra al menos 2 meses para ver la variación', clase: '' };
+  }
+  const ultimo   = historialPatrimonio[historialPatrimonio.length-1];
+  const anterior = historialPatrimonio[historialPatrimonio.length-2];
+  const diff = ultimo.neto - anterior.neto;
+  const pct  = anterior.neto !== 0 ? (diff/Math.abs(anterior.neto))*100 : 0;
+  const pos = diff >= 0;
+  return {
+    texto: `${pos?'+':''}${formatCOP(diff)} (${pos?'+':''}${pct.toFixed(1)}%) vs ${mesLegible(anterior.mes)}`,
+    clase: pos ? 'pos' : 'neg'
+  };
+};
+
+const renderEvolucionPatrimonio = () => {
+  drawEvolucionNeto();
+
+  const mpEl = document.getElementById('netoMejorPeorMes');
+  if (!mpEl) return;
+  if (historialPatrimonio.length < 2) {
+    mpEl.innerHTML = `<div style="font-size:11px;color:var(--muted)">Necesitas al menos 2 meses registrados para comparar.</div>`;
+  } else {
+    const variaciones = historialPatrimonio.slice(1).map((d,i) => ({
+      mes: d.mes, cambio: d.neto - historialPatrimonio[i].neto
+    }));
+    const mejor = [...variaciones].sort((a,b) => b.cambio - a.cambio)[0];
+    const peor  = [...variaciones].sort((a,b) => a.cambio - b.cambio)[0];
+    const fila = (label, v) => `
+      <div class="port-top-item">
+        <div><div class="port-top-name">${label}: ${mesLegible(v.mes)}</div></div>
+        <div style="color:${v.cambio>=0?'var(--accent)':'var(--danger)'};font-weight:800;font-family:var(--mono)">${v.cambio>=0?'+':''}${formatCOP(v.cambio)}</div>
+      </div>`;
+    mpEl.innerHTML = fila('📈 Mejor mes', mejor) + (variaciones.length>1 ? fila('📉 Peor mes', peor) : '');
+  }
+};
+
+/* ══════════════════════════════════════════════
+   METAS: tiempo restante y aporte mensual sugerido
+══════════════════════════════════════════════ */
+const calcMetaInfo = a => {
+  if (!a.objetivo || a.objetivo <= 0 || !a.fechaObj) return null;
+  const hoy = new Date();
+  const fechaMeta = parseFecha(a.fechaObj);
+  const diasRestantes = Math.ceil((fechaMeta - hoy) / 86400000);
+  const falt = Math.max(0, a.objetivo - a.actual);
+  const mesesRestantes = Math.max(diasRestantes / 30.44, 1/30.44);
+  const aporteSugerido = diasRestantes > 0 ? falt / mesesRestantes : falt;
+  return { diasRestantes, aporteSugerido, falt };
+};
+
+const renderComparacionMetas = () => {
+  const el = document.getElementById('metasComparacion');
+  if (!el) return;
+  const metas = ahorrosInversiones.filter(a => a.objetivo > 0);
+  if (!metas.length) {
+    el.innerHTML = `<div style="font-size:11px;color:var(--muted)">Crea un fondo con objetivo definido para compararlo aquí.</div>`;
+    return;
+  }
+  const ordenadas = [...metas].sort((a,b) => (b.actual/b.objetivo) - (a.actual/a.objetivo));
+  el.innerHTML = ordenadas.map(a => {
+    const pct = Math.min(100, Math.round((a.actual/a.objetivo)*100));
+    const color = a.color || '#cda149';
+    return `
+    <div class="port-top-item">
+      <div style="flex:1;margin-right:12px">
+        <div class="port-top-name">${a.nombre}</div>
+        <div class="ahorro-bar-bg" style="margin-top:5px"><div class="ahorro-bar-fill" style="width:${pct}%;background:${color}"></div></div>
+      </div>
+      <div style="font-weight:800;font-family:var(--mono);color:${color}">${pct}%</div>
+    </div>`;
+  }).join('');
+};
+
+/* ══════════════════════════════════════════════
+   RENDER: AHORRO E INVERSIÓN
+══════════════════════════════════════════════ */
+const renderAhorros = () => {
+  renderAhorroHero();
+  renderComparacionMetas();
+  const contenedor = document.getElementById('ahorroLista');
+  if (!ahorrosInversiones.length) {
+    contenedor.innerHTML = `<div class="empty-state"><div class="icon">💰</div><p>Sin fondos creados.<br>Crea tu primer fondo de ahorro o inversión.</p></div>`;
+    return;
+  }
+
+  contenedor.innerHTML = ahorrosInversiones.map(a => {
+    const pct  = a.objetivo > 0 ? Math.min(100, Math.round((a.actual / a.objetivo)*100)) : 0;
+    const falt = a.objetivo - a.actual;
+    const color = a.color || '#3dd9b3';
+    const metaInfo = calcMetaInfo(a);
+    return `
+      <div class="ahorro-card" style="border-color:${color}22">
+        <div style="position:absolute;top:0;left:0;bottom:0;width:3px;background:${color};border-radius:3px 0 0 3px"></div>
+        <div class="ahorro-card-header">
+          <div class="ahorro-card-left">
+            <div class="ahorro-icon" style="background:${color}18">${iconoTipo(a.tipo)}</div>
+            <div>
+              <div class="ahorro-name">${a.nombre}</div>
+              <div class="ahorro-type">${a.tipo}</div>
+            </div>
+          </div>
+          <button class="ahorro-menu-btn" onclick="abrirModalAhorro('${a.id}')">✏️</button>
+        </div>
+        <div class="ahorro-amounts">
+          <div class="ahorro-stat">
+            <div class="ahorro-stat-label">Acumulado</div>
+            <div class="ahorro-stat-value positive" style="color:${color}">${formatCOP(a.actual)}</div>
+          </div>
+          ${a.objetivo > 0 ? `
+          <div class="ahorro-stat">
+            <div class="ahorro-stat-label">Faltante</div>
+            <div class="ahorro-stat-value muted-val">${falt > 0 ? formatCOP(falt) : '✓ Meta lograda'}</div>
+          </div>` : `<div class="ahorro-stat">
+            <div class="ahorro-stat-label">Tipo</div>
+            <div class="ahorro-stat-value muted-val">Sin meta fija</div>
+          </div>`}
+        </div>
+        ${a.objetivo > 0 ? `
+        <div class="ahorro-progress-wrap">
+          <div class="ahorro-progress-header">
+            <span class="ahorro-progress-pct" style="color:${color}">${pct}% completado</span>
+            ${a.fechaObj ? `<span class="ahorro-progress-meta">Meta: ${fechaLegibleLarga(a.fechaObj)}</span>` : ''}
+          </div>
+          <div class="ahorro-bar-bg">
+            <div class="ahorro-bar-fill" style="width:${pct}%;background:${color}"></div>
+          </div>
+        </div>` : ''}
+        ${metaInfo ? `
+        <div style="display:flex;justify-content:space-between;gap:8px;margin-top:2px;margin-bottom:10px;font-size:11px;color:var(--text-dim)">
+          <span>${metaInfo.diasRestantes >= 0 ? `⏳ ${metaInfo.diasRestantes} día${metaInfo.diasRestantes===1?'':'s'} restante${metaInfo.diasRestantes===1?'':'s'}` : '⚠️ Fecha meta vencida'}</span>
+          ${metaInfo.falt > 0 ? `<span style="font-weight:700;color:${color}">Aporta ${formatCOP(Math.round(metaInfo.aporteSugerido))}/mes</span>` : ''}
+        </div>` : ''}
+        ${a.desc ? `<div style="font-size:11px;color:var(--muted);margin-bottom:10px">${a.desc}</div>` : ''}
+        <div class="ahorro-footer">
+          <button class="ahorro-action-btn add" onclick="abrirMovimiento('${a.id}','add')">+ Añadir</button>
+          <button class="ahorro-action-btn withdraw" onclick="abrirMovimiento('${a.id}','withdraw')">− Retirar</button>
+          <button class="ahorro-action-btn edit-btn" onclick="abrirModalAhorro('${a.id}')">Editar</button>
+        </div>
+      </div>`;
+  }).join('');
+};
+
+/* ══════════════════════════════════════════════
+   RENDER: GASTOS FIJOS
+══════════════════════════════════════════════ */
+const iconoDestinoGF = destino => ({ deuda:'💳', ahorro:'🐷', inversion:'📈' }[destino] || '');
+const nombreDestinoGF = g => {
+  if (g.destino === 'deuda')     return pasivos.find(p=>p.id===g.destinoId)?.nombre;
+  if (g.destino === 'ahorro')    return ahorrosInversiones.find(a=>a.id===g.destinoId)?.nombre;
+  if (g.destino === 'inversion') return inversiones.find(i=>i.id===g.destinoId)?.nombre;
+  return null;
+};
+
+const renderIngresoMensual = () => {
+  const ingreso = config.ingresoMensual || 0;
+  const totalFijos = gastosFijos.reduce((s,g)=>s+g.valor, 0);
+  const disponible = ingreso - totalFijos;
+  document.getElementById('ingresoMensualValor').textContent = formatCOP(ingreso);
+  const sub = document.getElementById('disponibleDespuesFijos');
+  sub.textContent = `${formatCOP(disponible)} disponible después de gastos fijos`;
+  sub.className = `port-hero-sub ${disponible >= 0 ? 'pos' : 'neg'}`;
+};
+
+const editarIngresoMensual = () => {
+  const nuevo = prompt(`Ingreso mensual (actual: ${formatCOP(config.ingresoMensual||0)}):`, config.ingresoMensual||0);
+  if (nuevo===null) return;
+  const val = parseFloat(nuevo.replace(/[^0-9.]/g,''));
+  if (!val||val<=0) { mostrarToast('Valor inválido','danger'); return; }
+  config.ingresoMensual = val; guardarConfig();
+  mostrarToast('Ingreso mensual actualizado ✓','success');
+  renderIngresoMensual();
+};
+
+const renderGastosFijos = () => {
+  renderIngresoMensual();
+
+  // Resumen
+  const total    = gastosFijos.reduce((s,g)=>s+g.valor, 0);
+  const pagado   = gastosFijos.filter(g=>g.pagado).reduce((s,g)=>s+g.valor, 0);
+  const pendiente= total - pagado;
+  const pct      = total > 0 ? Math.round((pagado/total)*100) : 0;
+
+  document.getElementById('gfTotal').textContent    = formatCOP(total);
+  document.getElementById('gfPagado').textContent   = formatCOP(pagado);
+  document.getElementById('gfPendiente').textContent= formatCOP(pendiente);
+  document.getElementById('gfPct').textContent      = `${pct}%`;
+  document.getElementById('gfProgressBar').style.width = `${pct}%`;
+  document.getElementById('gfProgressPct').textContent = `${pct}%`;
+  document.getElementById('gfProgressLabel').textContent = `${gastosFijos.filter(g=>g.pagado).length} de ${gastosFijos.length} pagados`;
+
+  // Mes label
+  const ahora = new Date();
+  document.getElementById('gfMesLabel').textContent =
+    ahora.toLocaleDateString('es-CO',{month:'long',year:'numeric'});
+
+  // Alertas
+  const hoy = ahora.getDate();
+  const alertasEl = document.getElementById('gfAlertas');
+  const vencidos = gastosFijos.filter(g=>!g.pagado && g.dia < hoy);
+  const proximos = gastosFijos.filter(g=>!g.pagado && g.dia >= hoy && g.dia - hoy <= 3);
+  let alertHtml = '';
+  if (vencidos.length) {
+    alertHtml += `<div class="gf-alert danger">⚠️ ${vencidos.length} pago${vencidos.length>1?'s':''} vencido${vencidos.length>1?'s':''}: ${vencidos.map(g=>g.nombre).join(', ')}</div>`;
+  }
+  if (proximos.length) {
+    alertHtml += `<div class="gf-alert">🔔 ${proximos.length} pago${proximos.length>1?'s':''} próximo${proximos.length>1?'s':''}: ${proximos.map(g=>`${g.nombre} (día ${g.dia})`).join(', ')}</div>`;
+  }
+  alertasEl.innerHTML = alertHtml;
+
+  // Lista
+  const contenedor = document.getElementById('gfLista');
+  if (!gastosFijos.length) {
+    contenedor.innerHTML = `<div class="empty-state"><div class="icon">📅</div><p>Sin gastos fijos registrados.<br>Agrega tus pagos recurrentes.</p></div>`;
+    return;
+  }
+
+  const sorted = [...gastosFijos].sort((a,b)=>a.dia - b.dia);
+  contenedor.innerHTML = sorted.map(g => {
+    const diasDiff = g.dia - hoy;
+    let clase = '', badge = '';
+    if (g.pagado) { clase = 'pagado'; badge = `<span class="gf-badge ok">✓ Pagado</span>`; }
+    else if (diasDiff < 0) { clase = 'vencido'; badge = `<span class="gf-badge vencido">Vencido</span>`; }
+    else if (diasDiff <= 3) { clase = 'proximo'; badge = `<span class="gf-badge proximo">Próximo</span>`; }
+    return `
+      <div class="gf-item ${clase}" id="gfitem-${g.id}">
+        <div class="gf-check-wrap">
+          <div class="gf-checkbox ${g.pagado?'checked':''}" onclick="togglePagoGF('${g.id}')">
+            ${g.pagado?'✓':''}
+          </div>
+        </div>
+        <div class="gf-info">
+          <div class="gf-name">${g.nombre}</div>
+          <div class="gf-meta">
+            <span>${g.categoria}</span>${badge}
+            ${g.metodo?`<span>· ${g.metodo}</span>`:''}
+            ${g.destino && g.destino!=='gasto' && nombreDestinoGF(g) ? `<span>· ${iconoDestinoGF(g.destino)} ${nombreDestinoGF(g)}</span>` : ''}
+          </div>
+        </div>
+        <div class="gf-right">
+          <div class="gf-valor">${formatCOP(g.valor)}</div>
+          <div class="gf-fecha">Día ${g.dia}</div>
+        </div>
+        <button class="gf-edit-btn" onclick="abrirModalGF('${g.id}')">✏</button>
+      </div>`;
+  }).join('');
+};
+
+/* ══════════════════════════════════════════════
+   RENDER GLOBAL
+══════════════════════════════════════════════ */
+const renderTodo = () => {
+  renderCicloBanner();
+  renderSummary();
+  renderGastos();
+  renderPatrimonio();
+  renderEvolucionPatrimonio();
+  renderChartCategorias();
+};
+
+/* ══════════════════════════════════════════════
+   AGREGAR GASTO SEMANAL (INTACTO)
+══════════════════════════════════════════════ */
+const agregarGasto = () => {
+  const cantidad  = parseFloat(document.getElementById('inputCantidad').value);
+  const categoria = document.getElementById('inputCategoria').value;
+  const nota      = document.getElementById('inputNota').value.trim();
+  const fecha     = document.getElementById('inputFecha').value;
+  if (!cantidad || cantidad<=0) { mostrarToast('Ingresa una cantidad válida','danger'); return; }
+  if (!fecha) { mostrarToast('Selecciona una fecha','danger'); return; }
+  const saldo = calcSaldo();
+  if (saldo>0 && cantidad>saldo*0.30) {
+    const ok = confirm(`⚠️ Este gasto (${formatCOP(cantidad)}) supera el 30% de tu saldo (${formatCOP(saldo)}). ¿Confirmar?`);
+    if (!ok) return;
+  }
+  semanaActual.gastos.push({ id:genId(), cantidad, categoria, nota, fecha });
+  guardarSemana();
+  document.getElementById('inputCantidad').value='';
+  document.getElementById('inputNota').value='';
+  if (navigator.vibrate) navigator.vibrate(40);
+  mostrarToast(`✓ ${formatCOP(cantidad)} registrado`,'success');
+  renderTodo();
+};
+
+/* ══════════════════════════════════════════════
+   MODAL EDICIÓN GASTO (INTACTO)
+══════════════════════════════════════════════ */
+const abrirModal = id => {
+  const gasto = semanaActual.gastos.find(g=>g.id===id);
+  if (!gasto) return;
+  gastoEditandoId = id;
+  document.getElementById('editCantidad').value = gasto.cantidad;
+  document.getElementById('editNota').value     = gasto.nota||'';
+  document.getElementById('editFecha').value    = gasto.fecha;
+  const sel = document.getElementById('editCategoria');
+  sel.innerHTML = config.categorias.map(c =>
+    `<option value="${c.nombre}" ${c.nombre===gasto.categoria?'selected':''}>${c.emoji} ${c.nombre}</option>`
+  ).join('');
+  document.getElementById('modalOverlay').classList.add('open');
+};
+
+const cerrarModal = () => {
+  document.getElementById('modalOverlay').classList.remove('open');
+  gastoEditandoId = null;
+};
+
+const guardarEdicion = () => {
+  const cantidad  = parseFloat(document.getElementById('editCantidad').value);
+  const categoria = document.getElementById('editCategoria').value;
+  const nota      = document.getElementById('editNota').value.trim();
+  const fecha     = document.getElementById('editFecha').value;
+  if (!cantidad || cantidad<=0) { mostrarToast('Cantidad inválida','danger'); return; }
+  const idx = semanaActual.gastos.findIndex(g=>g.id===gastoEditandoId);
+  if (idx===-1) return;
+  semanaActual.gastos[idx] = { ...semanaActual.gastos[idx], cantidad, categoria, nota, fecha };
+  guardarSemana(); cerrarModal();
+  mostrarToast('Gasto actualizado ✓','success');
+  renderTodo();
+};
+
+const eliminarGastoModal = () => {
+  if (!confirm('¿Eliminar este gasto?')) return;
+  semanaActual.gastos = semanaActual.gastos.filter(g=>g.id!==gastoEditandoId);
+  guardarSemana(); cerrarModal();
+  mostrarToast('Gasto eliminado','warn');
+  renderTodo();
+};
+
+document.getElementById('modalOverlay').addEventListener('click', e => {
+  if (e.target===document.getElementById('modalOverlay')) cerrarModal();
+});
+
+/* ══════════════════════════════════════════════
+   MODAL AHORRO: CREAR/EDITAR
+══════════════════════════════════════════════ */
+const abrirModalAhorro = (id=null) => {
+  ahorroEditandoId = id;
+  const elim = document.getElementById('btnElimAhorro');
+  if (id) {
+    const a = ahorrosInversiones.find(x=>x.id===id);
+    if (!a) return;
+    document.getElementById('modalAhorroTitulo').textContent = 'Editar fondo';
+    document.getElementById('ahorroNombre').value    = a.nombre;
+    document.getElementById('ahorroTipo').value      = a.tipo;
+    document.getElementById('ahorroObjetivo').value  = a.objetivo||'';
+    document.getElementById('ahorroActual').value    = a.actual||'';
+    document.getElementById('ahorroFechaObj').value  = a.fechaObj||'';
+    document.getElementById('ahorroColor').value     = a.color||'#3dd9b3';
+    document.getElementById('ahorroDesc').value      = a.desc||'';
+    elim.style.display = 'block';
+  } else {
+    document.getElementById('modalAhorroTitulo').textContent = 'Nuevo fondo';
+    ['ahorroNombre','ahorroObjetivo','ahorroActual','ahorroFechaObj','ahorroDesc'].forEach(id=>{
+      document.getElementById(id).value='';
+    });
+    document.getElementById('ahorroColor').value = '#3dd9b3';
+    elim.style.display = 'none';
+  }
+  document.getElementById('modalAhorro').classList.add('open');
+};
+
+const cerrarModalAhorro = () => {
+  document.getElementById('modalAhorro').classList.remove('open');
+  ahorroEditandoId = null;
+};
+
+const guardarAhorro = () => {
+  const nombre   = document.getElementById('ahorroNombre').value.trim();
+  const tipo     = document.getElementById('ahorroTipo').value;
+  const objetivo = parseFloat(document.getElementById('ahorroObjetivo').value)||0;
+  const actual   = parseFloat(document.getElementById('ahorroActual').value)||0;
+  const fechaObj = document.getElementById('ahorroFechaObj').value;
+  const color    = document.getElementById('ahorroColor').value;
+  const desc     = document.getElementById('ahorroDesc').value.trim();
+
+  if (!nombre) { mostrarToast('Ingresa un nombre','danger'); return; }
+
+  if (ahorroEditandoId) {
+    const idx = ahorrosInversiones.findIndex(a=>a.id===ahorroEditandoId);
+    if (idx!==-1) ahorrosInversiones[idx] = { ...ahorrosInversiones[idx], nombre, tipo, objetivo, actual, fechaObj, color, desc };
+  } else {
+    ahorrosInversiones.push({ id:genId(), nombre, tipo, objetivo, actual, fechaObj, color, desc });
+  }
+  guardarAhorros(); cerrarModalAhorro();
+  mostrarToast(`✓ Fondo "${nombre}" guardado`,'success');
+  renderAhorros(); renderPatrimonio();
+};
+
+const eliminarAhorro = () => {
+  if (!confirm('¿Eliminar este fondo?')) return;
+  ahorrosInversiones = ahorrosInversiones.filter(a=>a.id!==ahorroEditandoId);
+  guardarAhorros(); cerrarModalAhorro();
+  mostrarToast('Fondo eliminado','warn');
+  renderAhorros(); renderPatrimonio();
+};
+
+document.getElementById('modalAhorro').addEventListener('click', e=>{
+  if (e.target===document.getElementById('modalAhorro')) cerrarModalAhorro();
+});
+
+/* ══════════════════════════════════════════════
+   MODAL MOVIMIENTO AHORRO (AÑADIR/RETIRAR)
+══════════════════════════════════════════════ */
+const abrirMovimiento = (id, tipo) => {
+  movAhorroId = id; movTipo = tipo;
+  const a = ahorrosInversiones.find(x=>x.id===id);
+  document.getElementById('modalMovTitulo').textContent = tipo==='add' ? `Añadir a ${a.nombre}` : `Retirar de ${a.nombre}`;
+  document.getElementById('movCantidad').value='';
+  document.getElementById('movNota').value='';
+  document.getElementById('modalMovAhorro').classList.add('open');
+};
+
+const cerrarModalMov = () => {
+  document.getElementById('modalMovAhorro').classList.remove('open');
+  movAhorroId=null; movTipo=null;
+};
+
+const confirmarMovimiento = () => {
+  const cant = parseFloat(document.getElementById('movCantidad').value);
+  if (!cant || cant<=0) { mostrarToast('Cantidad inválida','danger'); return; }
+  const idx = ahorrosInversiones.findIndex(a=>a.id===movAhorroId);
+  if (idx===-1) return;
+  if (movTipo==='add') {
+    ahorrosInversiones[idx].actual += cant;
+    mostrarToast(`+${formatCOP(cant)} añadido ✓`,'success');
+  } else {
+    if (cant > ahorrosInversiones[idx].actual) { mostrarToast('Fondos insuficientes','danger'); return; }
+    ahorrosInversiones[idx].actual -= cant;
+    mostrarToast(`−${formatCOP(cant)} retirado`,'warn');
+  }
+  guardarAhorros(); cerrarModalMov();
+  renderAhorros(); renderPatrimonio();
+};
+
+document.getElementById('modalMovAhorro').addEventListener('click', e=>{
+  if (e.target===document.getElementById('modalMovAhorro')) cerrarModalMov();
+});
+
+/* ══════════════════════════════════════════════
+   SIMULADOR DE CRECIMIENTO (SIN LIBRERÍAS)
+══════════════════════════════════════════════ */
+const calcularSimulador = () => {
+  const aporte = parseFloat(document.getElementById('simAporte').value);
+  const renta  = parseFloat(document.getElementById('simRenta').value);
+  const anios  = parseInt(document.getElementById('simAnios').value);
+  if (!aporte||!renta||!anios||anios<1||anios>50) {
+    mostrarToast('Completa todos los campos correctamente','danger'); return;
+  }
+  const tasaMensual = (renta/100)/12;
+  const meses       = anios*12;
+  let valorFinal    = 0;
+  const datos       = [];
+
+  for (let m=1; m<=meses; m++) {
+    valorFinal = (valorFinal + aporte) * (1 + tasaMensual);
+    if (m % 12 === 0) datos.push(valorFinal);
+  }
+
+  const capitalAportado  = aporte * meses;
+  const interesesGenerados = valorFinal - capitalAportado;
+
+  document.getElementById('simCapital').textContent   = formatCOP(capitalAportado);
+  document.getElementById('simIntereses').textContent = formatCOP(interesesGenerados);
+  document.getElementById('simTotal').textContent     = formatCOP(valorFinal);
+  document.getElementById('simResultado').style.display = 'block';
+
+  // Dibujar gráfica
+  setTimeout(() => dibujarGraficaSimulador(datos, capitalAportado, aporte, anios), 50);
+};
+
+const dibujarGraficaSimulador = (datos, capitalAportado, aporte, anios) => {
+  const canvas = document.getElementById('chartSimulador');
+  if (!canvas) return;
+  const ctx  = canvas.getContext('2d');
+  const W    = canvas.offsetWidth || 400;
+  const H    = 130;
+  canvas.width = W; canvas.height = H;
+
+  const padL=10, padR=10, padT=10, padB=22;
+  const maxVal = Math.max(...datos);
+  const n      = datos.length;
+  const graphW = W - padL - padR;
+  const graphH = H - padT - padB;
+
+  ctx.clearRect(0,0,W,H);
+
+  // Área del total
+  ctx.beginPath();
+  ctx.moveTo(padL, H-padB);
+  datos.forEach((v,i) => {
+    const x = padL + (i/(n-1))*graphW;
+    const y = padT + (1 - v/maxVal)*graphH;
+    i===0 ? ctx.lineTo(x,y) : ctx.lineTo(x,y);
+  });
+  ctx.lineTo(padL+graphW, H-padB);
+  ctx.closePath();
+  const gradTotal = ctx.createLinearGradient(0,padT,0,H-padB);
+  gradTotal.addColorStop(0,'rgba(245,200,66,0.4)');
+  gradTotal.addColorStop(1,'rgba(245,200,66,0.02)');
+  ctx.fillStyle = gradTotal;
+  ctx.fill();
+
+  // Línea total
+  ctx.beginPath();
+  datos.forEach((v,i) => {
+    const x = padL + (i/(n-1))*graphW;
+    const y = padT + (1 - v/maxVal)*graphH;
+    i===0 ? ctx.moveTo(x,y) : ctx.lineTo(x,y);
+  });
+  ctx.strokeStyle='#f5c842'; ctx.lineWidth=2; ctx.stroke();
+
+  // Área capital aportado
+  const capitalPorAnio = aporte*12;
+  const datosCapital = datos.map((_,i) => capitalPorAnio*(i+1));
+  ctx.beginPath();
+  ctx.moveTo(padL, H-padB);
+  datosCapital.forEach((v,i)=>{
+    const x = padL+(i/(n-1))*graphW;
+    const y = padT+(1-Math.min(v,maxVal)/maxVal)*graphH;
+    i===0 ? ctx.lineTo(x,y) : ctx.lineTo(x,y);
+  });
+  ctx.lineTo(padL+graphW, H-padB);
+  ctx.closePath();
+  const gradCap = ctx.createLinearGradient(0,padT,0,H-padB);
+  gradCap.addColorStop(0,'rgba(124,133,245,0.3)');
+  gradCap.addColorStop(1,'rgba(124,133,245,0.02)');
+  ctx.fillStyle=gradCap; ctx.fill();
+
+  // Etiquetas eje X
+  ctx.fillStyle='rgba(255,255,255,0.3)'; ctx.font='9px DM Sans,sans-serif'; ctx.textAlign='center';
+  const step = Math.max(1, Math.floor(anios/5));
+  for (let y=step; y<=anios; y+=step) {
+    const idx = Math.min(y-1, datos.length-1);
+    const x = padL+(idx/(n-1))*graphW;
+    ctx.fillText(`${y}a`, x, H-4);
+  }
+};
+
+/* ══════════════════════════════════════════════
+   GASTOS FIJOS: MODAL CREAR/EDITAR
+══════════════════════════════════════════════ */
+const poblarSelectsDestinoGF = () => {
+  const optDeuda = pasivos.map(p => `<option value="${p.id}">${p.nombre}</option>`).join('');
+  document.getElementById('gfDestinoDeuda').innerHTML = optDeuda || '<option value="">Sin pasivos registrados</option>';
+  const optAhorro = ahorrosInversiones.map(a => `<option value="${a.id}">${a.nombre}</option>`).join('');
+  document.getElementById('gfDestinoAhorro').innerHTML = optAhorro || '<option value="">Sin fondos registrados</option>';
+  const optInv = inversiones.map(i => `<option value="${i.id}">${i.nombre}</option>`).join('');
+  document.getElementById('gfDestinoInversion').innerHTML = optInv || '<option value="">Sin inversiones registradas</option>';
+};
+
+const actualizarDestinoGF = () => {
+  const destino = document.getElementById('gfDestino').value;
+  document.getElementById('gfDestinoDeudaWrap').style.display     = destino === 'deuda'     ? 'block' : 'none';
+  document.getElementById('gfDestinoAhorroWrap').style.display    = destino === 'ahorro'    ? 'block' : 'none';
+  document.getElementById('gfDestinoInversionWrap').style.display = destino === 'inversion' ? 'block' : 'none';
+};
+
+const abrirModalGF = (id=null) => {
+  gfEditandoId = id;
+  poblarSelectsDestinoGF();
+  const elim = document.getElementById('btnElimGF');
+  if (id) {
+    const g = gastosFijos.find(x=>x.id===id);
+    if (!g) return;
+    document.getElementById('modalGFTitulo').textContent = 'Editar gasto fijo';
+    document.getElementById('gfNombre').value    = g.nombre;
+    document.getElementById('gfCategoria').value = g.categoria;
+    document.getElementById('gfValor').value     = g.valor;
+    document.getElementById('gfDia').value       = g.dia;
+    document.getElementById('gfMetodo').value    = g.metodo||'';
+    document.getElementById('gfNota').value      = g.nota||'';
+    document.getElementById('gfDestino').value   = g.destino || 'gasto';
+    actualizarDestinoGF();
+    if (g.destino === 'deuda')     document.getElementById('gfDestinoDeuda').value     = g.destinoId||'';
+    if (g.destino === 'ahorro')    document.getElementById('gfDestinoAhorro').value    = g.destinoId||'';
+    if (g.destino === 'inversion') document.getElementById('gfDestinoInversion').value = g.destinoId||'';
+    elim.style.display='block';
+  } else {
+    document.getElementById('modalGFTitulo').textContent = 'Nuevo gasto fijo';
+    ['gfNombre','gfValor','gfDia','gfNota'].forEach(id=>document.getElementById(id).value='');
+    document.getElementById('gfMetodo').value='';
+    document.getElementById('gfDestino').value='gasto';
+    actualizarDestinoGF();
+    elim.style.display='none';
+  }
+  document.getElementById('modalGF').classList.add('open');
+};
+
+const cerrarModalGF = () => {
+  document.getElementById('modalGF').classList.remove('open');
+  gfEditandoId=null;
+};
+
+const guardarGastoFijo = () => {
+  const nombre    = document.getElementById('gfNombre').value.trim();
+  const categoria = document.getElementById('gfCategoria').value;
+  const valor     = parseFloat(document.getElementById('gfValor').value);
+  const dia       = parseInt(document.getElementById('gfDia').value);
+  const metodo    = document.getElementById('gfMetodo').value;
+  const nota      = document.getElementById('gfNota').value.trim();
+  const destino   = document.getElementById('gfDestino').value;
+  let destinoId   = null;
+  if (destino === 'deuda')     destinoId = document.getElementById('gfDestinoDeuda').value || null;
+  if (destino === 'ahorro')    destinoId = document.getElementById('gfDestinoAhorro').value || null;
+  if (destino === 'inversion') destinoId = document.getElementById('gfDestinoInversion').value || null;
+
+  if (!nombre) { mostrarToast('Ingresa un nombre','danger'); return; }
+  if (!valor||valor<=0) { mostrarToast('Ingresa un valor válido','danger'); return; }
+  if (!dia||dia<1||dia>31) { mostrarToast('Día inválido (1-31)','danger'); return; }
+  if (destino !== 'gasto' && !destinoId) { mostrarToast('Selecciona a qué destino específico va este pago','danger'); return; }
+
+  if (gfEditandoId) {
+    const idx = gastosFijos.findIndex(g=>g.id===gfEditandoId);
+    if (idx!==-1) {
+      const anterior = gastosFijos[idx];
+      if (anterior.pagado) revertirEfectoGF(anterior); // deshace el efecto viejo antes de cambiar nada
+      const actualizado = { ...anterior, nombre, categoria, valor, dia, metodo, nota, destino, destinoId };
+      if (actualizado.pagado) aplicarEfectoGF(actualizado); // reaplica con los valores nuevos
+      gastosFijos[idx] = actualizado;
+    }
+  } else {
+    gastosFijos.push({ id:genId(), nombre, categoria, valor, dia, metodo, nota, destino, destinoId, pagado:false });
+  }
+  guardarGastosFijos(); cerrarModalGF();
+  mostrarToast(`✓ "${nombre}" guardado`,'success');
+  renderGastosFijos();
+  refrescarTrasEfectoGF();
+};
+
+const eliminarGastoFijo = () => {
+  if (!confirm('¿Eliminar este gasto fijo?')) return;
+  gastosFijos = gastosFijos.filter(g=>g.id!==gfEditandoId);
+  guardarGastosFijos(); cerrarModalGF();
+  mostrarToast('Gasto fijo eliminado','warn');
+  renderGastosFijos();
+};
+
+/* ══════════════════════════════════════════════
+   DESTINO DEL PRESUPUESTO: aplicar/revertir efecto
+   (pago de deuda / aporte a ahorro / aporte a inversión)
+══════════════════════════════════════════════ */
+const aplicarEfectoGF = g => {
+  if (g.destino === 'deuda' && g.destinoId) {
+    const idx = pasivos.findIndex(p => p.id === g.destinoId);
+    if (idx === -1) return;
+    g.efectoPrevio = { saldoActual: pasivos[idx].saldoActual };
+    pasivos[idx].saldoActual = Math.max(0, pasivos[idx].saldoActual - g.valor);
+    guardarPasivos();
+  } else if (g.destino === 'ahorro' && g.destinoId) {
+    const idx = ahorrosInversiones.findIndex(a => a.id === g.destinoId);
+    if (idx === -1) return;
+    g.efectoPrevio = { actual: ahorrosInversiones[idx].actual };
+    ahorrosInversiones[idx].actual += g.valor;
+    guardarAhorros();
+  } else if (g.destino === 'inversion' && g.destinoId) {
+    const idx = inversiones.findIndex(i => i.id === g.destinoId);
+    if (idx === -1) return;
+    const inv = inversiones[idx];
+    g.efectoPrevio = { cantidad: inv.cantidad, precioProm: inv.precioProm };
+    const unidadesNuevas = inv.precioActual > 0 ? g.valor / inv.precioActual : 0;
+    const valorAnteriorTotal = inv.cantidad * inv.precioProm;
+    const nuevaCantidad = inv.cantidad + unidadesNuevas;
+    inv.precioProm = nuevaCantidad > 0 ? (valorAnteriorTotal + g.valor) / nuevaCantidad : inv.precioProm;
+    inv.cantidad = nuevaCantidad;
+    guardarInversiones();
+  }
+};
+
+const revertirEfectoGF = g => {
+  if (!g.efectoPrevio) return;
+  if (g.destino === 'deuda' && g.destinoId) {
+    const idx = pasivos.findIndex(p => p.id === g.destinoId);
+    if (idx !== -1) pasivos[idx].saldoActual = g.efectoPrevio.saldoActual;
+    guardarPasivos();
+  } else if (g.destino === 'ahorro' && g.destinoId) {
+    const idx = ahorrosInversiones.findIndex(a => a.id === g.destinoId);
+    if (idx !== -1) ahorrosInversiones[idx].actual = g.efectoPrevio.actual;
+    guardarAhorros();
+  } else if (g.destino === 'inversion' && g.destinoId) {
+    const idx = inversiones.findIndex(i => i.id === g.destinoId);
+    if (idx !== -1) { inversiones[idx].cantidad = g.efectoPrevio.cantidad; inversiones[idx].precioProm = g.efectoPrevio.precioProm; }
+    guardarInversiones();
+  }
+  g.efectoPrevio = null;
+};
+
+// Refresca cualquier pantalla que dependa de deudas/ahorro/inversión tras aplicar un efecto
+const refrescarTrasEfectoGF = () => {
+  renderPatrimonio();
+  if (document.getElementById('page-ahorro').classList.contains('active')) {
+    renderAhorros();
+    if (subtabActual === 'inversiones') renderInversiones();
+    if (subtabActual === 'portafolio')  renderPortafolio();
+  }
+  if (document.getElementById('page-deudas').classList.contains('active')) renderPasivos();
+};
+
+const togglePagoGF = id => {
+  const idx = gastosFijos.findIndex(g=>g.id===id);
+  if (idx===-1) return;
+  const g = gastosFijos[idx];
+  g.pagado = !g.pagado;
+  if (g.pagado) aplicarEfectoGF(g); else revertirEfectoGF(g);
+  guardarGastosFijos();
+  if (navigator.vibrate) navigator.vibrate(30);
+  const destinoMsg = g.pagado && g.destino !== 'gasto' && g.destino
+    ? ({ deuda:' · deuda actualizada', ahorro:' · ahorro actualizado', inversion:' · inversión actualizada' })[g.destino]
+    : '';
+  mostrarToast((g.pagado ? '✓ Marcado como pagado' : 'Marcado como pendiente') + destinoMsg,
+    g.pagado ? 'success' : 'warn');
+  renderGastosFijos();
+  refrescarTrasEfectoGF();
+};
+
+document.getElementById('modalGF').addEventListener('click', e=>{
+  if (e.target===document.getElementById('modalGF')) cerrarModalGF();
+});
+
+/* ══════════════════════════════════════════════
+   HISTORIAL TOGGLE (INTACTO)
+══════════════════════════════════════════════ */
+const toggleHistorial = idx => {
+  const item = document.getElementById(`hist-${idx}`);
+  if (item) item.classList.toggle('open');
+};
+
+/* ══════════════════════════════════════════════
+   PRESUPUESTO EDITABLE (INTACTO)
+══════════════════════════════════════════════ */
+const editarPresupuesto = () => {
+  const nuevo = prompt(`Nuevo presupuesto semanal (actual: ${formatCOP(semanaActual.presupuesto)}):`, semanaActual.presupuesto);
+  if (nuevo===null) return;
+  const val = parseFloat(nuevo.replace(/[^0-9.]/g,''));
+  if (!val||val<=0) { mostrarToast('Valor inválido','danger'); return; }
+  semanaActual.presupuesto=val; guardarSemana();
+  mostrarToast('Presupuesto actualizado ✓','success');
+  renderTodo(); actualizarConfigView();
+};
+
+const editarPresupuestoDefault = () => {
+  const nuevo = prompt(`Presupuesto semanal por defecto (actual: ${formatCOP(config.presupuestoDefault)}):`, config.presupuestoDefault);
+  if (nuevo===null) return;
+  const val = parseFloat(nuevo.replace(/[^0-9.]/g,''));
+  if (!val||val<=0) { mostrarToast('Valor inválido','danger'); return; }
+  config.presupuestoDefault=val; guardarConfig();
+  mostrarToast('Presupuesto por defecto actualizado ✓','success');
+  actualizarConfigView();
+};
+
+const editarDiaCobro = () => {
+  const nuevo = prompt(`Día de cobro del salario (1-31). Actual: día ${config.diaCobro||22}:`, config.diaCobro||22);
+  if (nuevo===null) return;
+  const val = parseInt(nuevo);
+  if (!val||val<1||val>31) { mostrarToast('Día inválido (1-31)','danger'); return; }
+  config.diaCobro=val; guardarConfig();
+  mostrarToast(`Día de cobro actualizado: día ${val} ✓`,'success');
+  actualizarConfigView(); verificarSemana(); renderTodo();
+};
+
+/* ══════════════════════════════════════════════
+   TEMA (INTACTO)
+══════════════════════════════════════════════ */
+const cambiarTema = oscuro => {
+  const tema = oscuro ? 'dark' : 'light';
+  document.documentElement.setAttribute('data-theme', tema);
+  config.tema=tema; guardarConfig();
+};
+
+/* ══════════════════════════════════════════════
+   REINICIO MANUAL SEMANA (INTACTO)
+══════════════════════════════════════════════ */
+const reiniciarSemana = () => {
+  if (!confirm('¿Reiniciar la semana actual? El sobrante o excedente se trasladará a la nueva semana.')) return;
+  const hoy=new Date(), info=calcularSemanaFinanciera(hoy);
+  const totalGastado = semanaActual.gastos.reduce((s,g) => s + g.cantidad, 0);
+  const sobrante = semanaActual.presupuesto - totalGastado;
+  historial.unshift({
+    inicioSemana: semanaActual.inicioSemana,
+    finSemana:    semanaActual.finSemana||info.finSemana,
+    numeroSemana: semanaActual.numeroSemana||info.numeroSemana,
+    inicioCiclo:  semanaActual.inicioCiclo||info.inicioCiclo,
+    presupuesto:  semanaActual.presupuesto,
+    gastos:       [...semanaActual.gastos],
+    sobrante:     sobrante
+  });
+  guardarHistorial();
+  const presupuestoNuevo = config.presupuestoDefault + sobrante;
+  semanaActual = {
+    inicioSemana: info.inicioSemana, finSemana: info.finSemana,
+    numeroSemana: info.numeroSemana, inicioCiclo: info.inicioCiclo,
+    presupuesto: Math.max(0, presupuestoNuevo),
+    sobraAnterior: sobrante,
+    gastos:[]
+  };
+  guardarSemana();
+  const msg = sobrante >= 0
+    ? `✓ Semana reiniciada · +${formatCOP(sobrante)} de sobrante incluido`
+    : `✓ Semana reiniciada · ${formatCOP(Math.abs(sobrante))} de excedente descontado`;
+  mostrarToast(msg, sobrante >= 0 ? 'success' : 'warn');
+  renderTodo();
+};
+
+/* ══════════════════════════════════════════════
+   EXPORTAR CSV (INTACTO)
+══════════════════════════════════════════════ */
+const exportarCSV = () => {
+  if (!semanaActual.gastos.length) { mostrarToast('Sin gastos para exportar','warn'); return; }
+  const filas=[['Fecha','Categoría','Nota','Cantidad COP']];
+  semanaActual.gastos.forEach(g=>filas.push([g.fecha,g.categoria,g.nota||'',g.cantidad]));
+  descargarCSV(filas,`finanzas-semana-${semanaActual.inicioSemana}.csv`);
+  mostrarToast('CSV exportado ✓','success');
+};
+
+const exportarHistorialCSV = () => {
+  if (!historial.length) { mostrarToast('Sin historial para exportar','warn'); return; }
+  const filas=[['Ciclo','Semana','Fecha','Categoría','Nota','Cantidad COP']];
+  historial.forEach(sem=>sem.gastos.forEach(g=>
+    filas.push([sem.inicioCiclo||'',sem.inicioSemana,g.fecha,g.categoria,g.nota||'',g.cantidad])
+  ));
+  descargarCSV(filas,`finanzas-historial-${fechaStr(new Date())}.csv`);
+  mostrarToast('Historial exportado ✓','success');
+};
+
+const descargarCSV = (filas, nombre) => {
+  const csv  = filas.map(f=>f.map(v=>`"${v}"`).join(',')).join('\n');
+  const blob = new Blob([csv],{type:'text/csv;charset=utf-8;'});
+  const url  = URL.createObjectURL(blob);
+  const a    = document.createElement('a');
+  a.href=url; a.download=nombre; a.click();
+  URL.revokeObjectURL(url);
+};
+
+/* ══════════════════════════════════════════════
+   EXPORTAR TODO A EXCEL (.xlsx) — NUEVO
+══════════════════════════════════════════════ */
+const exportarExcelCompleto = () => {
+  if (typeof XLSX === 'undefined') {
+    mostrarToast('No se pudo cargar el motor de Excel. Revisa tu conexión a internet e intenta de nuevo.', 'danger');
+    return;
+  }
+  const wb = XLSX.utils.book_new();
+
+  // Gastos (historial + semana actual)
+  const filasGastos = [['Ciclo','Semana','Fecha','Categoría','Nota','Cantidad (COP)']];
+  historial.forEach(sem => sem.gastos.forEach(g =>
+    filasGastos.push([sem.inicioCiclo||'', sem.inicioSemana, g.fecha, g.categoria, g.nota||'', g.cantidad])
+  ));
+  (semanaActual.gastos||[]).forEach(g =>
+    filasGastos.push([semanaActual.inicioCiclo||'', semanaActual.inicioSemana||'', g.fecha, g.categoria, g.nota||'', g.cantidad])
+  );
+  XLSX.utils.book_append_sheet(wb, XLSX.utils.aoa_to_sheet(filasGastos), 'Gastos');
+
+  // Gastos fijos
+  const filasGF = [['Nombre','Categoría','Valor (COP)','Día de pago','Método','Nota','Pagado este mes','Destino','Destino específico']];
+  gastosFijos.forEach(g => filasGF.push([
+    g.nombre, g.categoria||'', g.valor, g.dia, g.metodo||'', g.nota||'', g.pagado?'Sí':'No',
+    g.destino && g.destino!=='gasto' ? ({deuda:'Pago de deuda',ahorro:'Aporte a ahorro',inversion:'Aporte a inversión'})[g.destino] : 'Gasto fijo',
+    nombreDestinoGF(g) || ''
+  ]));
+  XLSX.utils.book_append_sheet(wb, XLSX.utils.aoa_to_sheet(filasGF), 'Presupuesto');
+
+  // Ahorro y metas
+  const filasAhorro = [['Nombre','Tipo','Objetivo (COP)','Actual (COP)','% Avance','Fecha objetivo','Días restantes','Aporte mensual sugerido (COP)']];
+  ahorrosInversiones.forEach(a => {
+    const pct = a.objetivo>0 ? Math.round((a.actual/a.objetivo)*100) : '';
+    const info = calcMetaInfo(a);
+    filasAhorro.push([
+      a.nombre, a.tipo, a.objetivo||0, a.actual||0, pct,
+      a.fechaObj||'', info ? info.diasRestantes : '', info ? Math.round(info.aporteSugerido) : ''
+    ]);
+  });
+  XLSX.utils.book_append_sheet(wb, XLSX.utils.aoa_to_sheet(filasAhorro), 'Ahorro y Metas');
+
+  // Inversiones (cartera)
+  const filasInv = [['Nombre','Ticker','Categoría','Plataforma','Moneda','Cantidad','Precio promedio','Precio actual','Valor invertido (COP)','Valor actual (COP)','Ganancia/Pérdida (COP)','Rentabilidad %','Fecha compra','Observaciones']];
+  inversiones.forEach(inv => {
+    const c = calcInversion(inv);
+    filasInv.push([inv.nombre, inv.ticker||'', inv.categoria, inv.plataforma||'', inv.moneda, inv.cantidad, inv.precioProm, inv.precioActual, Math.round(c.valorInvertido), Math.round(c.valorActual), Math.round(c.gpAbs), Number(c.gpPct.toFixed(2)), inv.fechaCompra||'', inv.observaciones||'']);
+  });
+  XLSX.utils.book_append_sheet(wb, XLSX.utils.aoa_to_sheet(filasInv), 'Inversiones');
+
+  // Portafolio (resumen y distribución)
+  const { totalInvertido, totalActual, gpTotalAbs, gpTotalPct, porCategoria, porMoneda, porPlataforma } = calcCartera();
+  const filasPort = [['Resumen de cartera','']];
+  filasPort.push(['Valor invertido (COP)', Math.round(totalInvertido)]);
+  filasPort.push(['Valor actual (COP)', Math.round(totalActual)]);
+  filasPort.push(['Ganancia/Pérdida (COP)', Math.round(gpTotalAbs)]);
+  filasPort.push(['Rentabilidad %', Number(gpTotalPct.toFixed(2))]);
+  filasPort.push(['','']);
+  filasPort.push(['Distribución por tipo de activo','']);
+  const ahorroTotalExport = calcPatrimonio().totalAhorrado;
+  const porCategoriaExport = { ...porCategoria };
+  if (ahorroTotalExport > 0) porCategoriaExport['Ahorro'] = ahorroTotalExport;
+  Object.entries(porCategoriaExport).forEach(([k,v]) => filasPort.push([k, Math.round(v)]));
+  filasPort.push(['','']);
+  filasPort.push(['Distribución por moneda','']);
+  Object.entries(porMoneda).forEach(([k,v]) => filasPort.push([k, Math.round(v)]));
+  filasPort.push(['','']);
+  filasPort.push(['Distribución por plataforma','']);
+  Object.entries(porPlataforma).forEach(([k,v]) => filasPort.push([k, Math.round(v)]));
+  XLSX.utils.book_append_sheet(wb, XLSX.utils.aoa_to_sheet(filasPort), 'Portafolio');
+
+  // Pasivos
+  const filasPasivos = [['Nombre','Tipo','Saldo actual (COP)','Tasa interés %','Cuota mensual (COP)','Observaciones']];
+  pasivos.forEach(p => filasPasivos.push([p.nombre, p.tipo, p.saldoActual, p.tasaInteres||'', p.cuotaMensual||'', p.observaciones||'']));
+  XLSX.utils.book_append_sheet(wb, XLSX.utils.aoa_to_sheet(filasPasivos), 'Pasivos');
+
+  // Patrimonio neto (historial + valor de hoy)
+  const filasNeto = [['Mes','Activos (COP)','Pasivos (COP)','Patrimonio Neto (COP)']];
+  historialPatrimonio.forEach(h => filasNeto.push([mesLegible(h.mes), Math.round(h.activos), Math.round(h.pasivos), Math.round(h.neto)]));
+  const netoHoy = calcPatrimonioNeto();
+  filasNeto.push(['Hoy', Math.round(netoHoy.activos), Math.round(netoHoy.pasivos), Math.round(netoHoy.neto)]);
+  XLSX.utils.book_append_sheet(wb, XLSX.utils.aoa_to_sheet(filasNeto), 'Patrimonio Neto');
+
+  // Configuración
+  const filasConfig = [['Parámetro','Valor']];
+  filasConfig.push(['Ingreso mensual (COP)', config.ingresoMensual]);
+  filasConfig.push(['Presupuesto por defecto (COP)', config.presupuestoDefault]);
+  filasConfig.push(['Día de cobro', config.diaCobro]);
+  filasConfig.push(['Tema', config.tema]);
+  XLSX.utils.book_append_sheet(wb, XLSX.utils.aoa_to_sheet(filasConfig), 'Configuración');
+
+  XLSX.writeFile(wb, `ivan-finanzas-${fechaStr(new Date())}.xlsx`);
+  mostrarToast('✓ Excel exportado con todos tus datos', 'success');
+};
+
+/* ══════════════════════════════════════════════
+   NAVEGACIÓN
+══════════════════════════════════════════════ */
+const irPagina = id => {
+  document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+  document.querySelectorAll('.nav-tab').forEach(t=>t.classList.remove('active'));
+  document.getElementById(id)?.classList.add('active');
+  const tabId = 'tab-' + id.replace('page-','');
+  document.getElementById(tabId)?.classList.add('active');
+  if (id==='page-historial')     renderHistorial();
+  if (id==='page-ahorro') {
+    renderAhorros(); renderPatrimonio();
+    if (subtabActual==='inversiones') renderInversiones();
+    if (subtabActual==='portafolio')  renderPortafolio();
+  }
+  if (id==='page-deudas')        renderPasivos();
+  if (id==='page-gastos-fijos')  renderGastosFijos();
+};
+
+/* ══════════════════════════════════════════════
+   TOAST (INTACTO)
+══════════════════════════════════════════════ */
+let toastTimer=null;
+const mostrarToast = (msg, tipo='success') => {
+  const el=document.getElementById('toast');
+  el.textContent=msg; el.className=`toast ${tipo} show`;
+  if (toastTimer) clearTimeout(toastTimer);
+  toastTimer=setTimeout(()=>el.classList.remove('show'),2800);
+};
+
+/* ══════════════════════════════════════════════
+   SELECTS Y CONFIG VIEW (INTACTOS)
+══════════════════════════════════════════════ */
+const poblarSelects = () => {
+  const opts = config.categorias.map(c=>`<option value="${c.nombre}">${c.emoji} ${c.nombre}</option>`).join('');
+  document.getElementById('inputCategoria').innerHTML=opts;
+  document.getElementById('editCategoria').innerHTML =opts;
+};
+
+const actualizarConfigView = () => {
+  document.getElementById('configPresupLabel').textContent = `${formatCOP(config.presupuestoDefault)} / semana`;
+  document.getElementById('configDiaCobro').textContent    = `Día ${config.diaCobro||22} de cada mes`;
+  document.getElementById('toggleTema').checked            = config.tema==='dark';
+};
+
+const setFechaHoy = () => {
+  document.getElementById('inputFecha').value = fechaStr(new Date());
+};
+
+/* ══════════════════════════════════════════════
+   ALERTA DÍA DE PAGO (INTACTA)
+══════════════════════════════════════════════ */
+const verificarAlertaCobro = () => {
+  const diasPago = diasParaProxPago(new Date());
+  if (diasPago===0) setTimeout(()=>mostrarToast('💰 ¡Hoy es día de pago! Nuevo ciclo iniciado 🎉','success'),800);
+};
+
+/* ══════════════════════════════════════════════
+   INICIALIZACIÓN
+══════════════════════════════════════════════ */
+const inicializar = () => {
+  cargarDatos();
+  if (!localStorage.getItem('userConfig')) guardarConfig();
+  verificarSemana();
+  verificarMesGF(); // verificar reinicio mensual de GF
+  document.documentElement.setAttribute('data-theme', config.tema||'dark');
+  poblarSelects();
+  setFechaHoy();
+  actualizarConfigView();
+  renderTodo();
+  verificarAlertaCobro();
+  ocultarSplash();
+};
+
+/* ══════════════════════════════════════════════
+   PANTALLA DE CARGA
+══════════════════════════════════════════════ */
+const ocultarSplash = () => {
+  const splash = document.getElementById('splashScreen');
+  if (!splash) return;
+  setTimeout(() => splash.classList.add('hidden'), 550);
+};
+
+inicializar();
+</script>
+</body>
+</html>
